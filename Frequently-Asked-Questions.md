@@ -1,6 +1,3 @@
-Welcome to the Shinobi wiki!
-It's a little empty but here is some useful information.
-
 **Which cameras was this implemented for?**
 
 When i started MJPEG, and JPEG.
