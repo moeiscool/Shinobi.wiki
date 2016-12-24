@@ -4,7 +4,7 @@ When i started MJPEG, and JPEG.
 
 It does : MJPEG, JPEG and RTSP
 
-I am looking into adding local cameras, but later.
+I am looking into adding local cameras later.
 
 **Would it work for a raspberry pi streaming RTSP h264 video?**
 
@@ -12,7 +12,7 @@ If you can open the stream in VLC Media Player then ffmpeg should be able to get
 
 **Does it record continuously?**
 
-yes, does a cutoff at 15 minutes (hardcoded for now). 
+yes, does a cutoff at 15 minutes by default. You can change it in the monitor settings. 
 
 **Does it use motion detection?**
 
@@ -24,7 +24,7 @@ It does but for some wacky reason the time is off sometimes. I am trying to figu
 
 **Is the video montage showing the actual stream or a reduced version?**
 
-I set it to reduce the size to 640x480 i think because when I had 2048x1536 frames some of them didn't even load because it would take so long for the browser to render them and before it could render it would get replaced.. essentially you are getting the stream but you just cant see anything.
+I set it to reduce the size to 640x480 because when I had 2048x1536 frames some of them didn't even load because it would take so long for the browser to render them and before it could render it would get replaced.. essentially you are getting the stream but you just cant see anything.
 
 **Imagine 15 1080p IP cameras, the montage can easily overload the NIC on the server...**
 
