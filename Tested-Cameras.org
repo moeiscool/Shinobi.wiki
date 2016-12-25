@@ -6,3 +6,4 @@ To suggest cameras for addition here please open an issue with Model, Resolution
 |Grandstream GXV3615|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
 |Foscam FI9826W|1280x720|RTSP|/videoSub|WebM, MP4|
 |AXIS Q6034-E|1280x720|RTSP|/axis-media/media.3gp|WebM, MP4|
+|AOTE IP Camera|640x480|HTTP|/cgi-bin/snapshot.cgi?1|WebM|
