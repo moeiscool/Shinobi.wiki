@@ -2,6 +2,6 @@ To suggest cameras for addition here please open an issue with Model, Resolution
 
 |Model|Resolution|Protocol|Stream URL|Save to|
 |---+---+-----|
-|Grandstream GXV3610-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM & MP4|
-|Grandstream GXV3615-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM & MP4|
-|Foscam FI9826W|1280x720|RTSP|/videoSub|WebM & MP4|
+|Grandstream GXV3610-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
+|Grandstream GXV3615-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
+|Foscam FI9826W|1280x720|RTSP|/videoSub|WebM, MP4|
