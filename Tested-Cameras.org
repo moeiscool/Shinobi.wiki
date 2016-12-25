@@ -1,4 +1,4 @@
-To suggest cameras for addition here please open an issue with Model, Resolution, Protocol, Stream URL, etc.
+To suggest cameras for addition here please open an issue with Model, Resolution, etc. Really though if you can get MJPEG or JPEG in the browser or H264 in VLC then your camera should work with Shinobi.
 
 |Model|Resolution|Type|Stream URL|Save to|
 |---+---+-----|
