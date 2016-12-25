@@ -1,0 +1,1 @@
+To suggest cameras for addition here please open an issue with the fields shown in the table for each new camera.
