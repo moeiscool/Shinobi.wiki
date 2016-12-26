@@ -2,9 +2,7 @@
 
 When i started MJPEG, and JPEG.
 
-It does : MJPEG, JPEG, and H264
-Added 26/12/2016 : Shinobi Streamer
-
+It does:
 |Type|Description|Added|
 |---+---+-----|
 |JPEG|Snapshot Image URL|Since the beginning|
