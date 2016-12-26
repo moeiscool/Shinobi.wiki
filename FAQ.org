@@ -10,7 +10,7 @@ It does:
 |H264|MP4 Video made by the camera|14/12/2016|
 |Shinobi Streamer|RTC based stream capture done by a compatible browser.|26/12/2016|
 
-I am looking into adding local cameras later.
+I am looking into adding local cameras later. Even though *Shinobi Streamer*, in a sense, can be considered as method for recording local cameras.
 
 ** Would it work for a raspberry pi streaming RTSP h264 video?
 
