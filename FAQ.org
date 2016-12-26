@@ -1,14 +1,6 @@
 ** What type of Cameras are supported?
 
-When i started MJPEG, and JPEG.
-
-It does:
-|Type|Description|Added|
-|---+---+-----|
-|JPEG|Snapshot Image URL|Since the beginning|
-|MJPEG|Motion JPEG Image stream|Since the beginning|
-|H264|MP4 Video made by the camera|14/12/2016|
-|Shinobi Streamer|RTC based stream capture done by a compatible browser.|26/12/2016|
+Please view the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
 
 I am looking into adding local cameras later. Even though *Shinobi Streamer*, in a sense, can be considered as method for recording local cameras.
 
