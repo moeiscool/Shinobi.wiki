@@ -1,4 +1,4 @@
-** Which cameras was this implemented for?
+** What type of Cameras are supported?
 
 When i started MJPEG, and JPEG.
 
