@@ -3,7 +3,7 @@
 |JPEG|Snapshot Image URL|Since the beginning|
 |MJPEG|Motion JPEG Image stream|Since the beginning|
 |H264|MP4 Video made by the camera|14/12/2016|
-|Shinobi Streamer v1|RTC based stream capture done by a compatible browser. /Currently streams video only./ |26/12/2016|
+|Streamer v1|RTC based stream capture done by a compatible browser. /Currently streams video only./ |26/12/2016|
 
 *Shinobi Streamer*, in a sense, can be considered as a method for recording local cameras.
 
@@ -11,7 +11,7 @@
 
 |Model|Resolution|Type|Stream URL|Save to|
 |---+---+-----|
-|Alienware R15 Webcam on Firefox|640x480|Shinobi Streamer|Login as a Streamer|WebM|
+|Alienware R15 Webcam on Firefox|640x480|Streamer|Login as a Streamer|WebM|
 |Grandstream GXV3610-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
 |Grandstream GXV3615|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
 |Foscam FI9826W|1280x720|H264|/videoSub|WebM, MP4|
