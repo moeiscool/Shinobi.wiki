@@ -44,7 +44,12 @@ Setting the mode to `record` on a camera with ID `bunny` for `10 minutes` under 
 http://xxx.xxx.xxx.xxx/monitor/2Df5hBE/bunny/record/10/min
 ```
 
-*[*TIME INTERVAL]* can be left blank to use *seconds* or changed to:
+*[*MODE]* can be one of the following. `stop = Disabled` , `start = Watch-Only`, and `record` = `Record`
+```
+stop, start, record
+```
+
+*[*TIME INTERVAL]* can be left blank to use *seconds* or one of the following.
 ```
 min, minute, minutes, hr, hour, hours, day, or days
 ```
