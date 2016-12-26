@@ -26,7 +26,19 @@ I set it to reduce the size to 640x480 because when I had 2048x1536 frames some 
 
 Sure. Why not? To set the mode of your camera you can type. Future revisions will require an API key to interface with this.
 
-Here is an example of setting the mode to `record` on a camera with ID `bunny` for `10 minutes` under group key `2Df5hBE`. 
+Structure is as follows.
+
+```
+http://xxx.xxx.xxx.xxx/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[*TIME]/[*TIME INTERVAL]
+```
+
+Here is an example of setting the mode to `record` on a camera with ID `bunny` under group key `2Df5hBE`. It will stay in this mode until changed.
+
+```
+http://xxx.xxx.xxx.xxx/monitor/2Df5hBE/bunny/record
+```
+
+Setting the mode to `record` on a camera with ID `bunny` for `10 minutes` under group key `2Df5hBE`. It will automatically return to `Disabled` itself after `10 minutes`.
 
 ```
 http://xxx.xxx.xxx.xxx/monitor/2Df5hBE/bunny/record/10/min
