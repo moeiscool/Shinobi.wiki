@@ -2,8 +2,6 @@
 
 Please view the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
 
-I am looking into adding local cameras later. Even though *Shinobi Streamer*, in a sense, can be considered as method for recording local cameras.
-
 ** Would it work for a raspberry pi streaming RTSP h264 video?
 
 If you can open the stream in VLC Media Player then ffmpeg should be able to get it too. ffmpeg is what Shinobi uses for encoding.
