@@ -11,7 +11,7 @@
 
 |Model|Resolution|Type|Stream URL|Save to|
 |---+---+-----|
-|Alienware R15, Firefox|2048x1536|Shinobi Streamer|Login as a Streamer|WebM|
+|Alienware R15 Webcam on Firefox|2048x1536|Shinobi Streamer|Login as a Streamer|WebM|
 |Grandstream GXV3610-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
 |Grandstream GXV3615|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
 |Foscam FI9826W|1280x720|H264|/videoSub|WebM, MP4|
