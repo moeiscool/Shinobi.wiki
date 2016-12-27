@@ -1,3 +1,5 @@
+A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]
+
 ** Firstly what is CCTV? What is Open Source?
 It's a fancy way of saying DVR (Digital Video Recorder). Closed-Circuit Television is a system in which multiple cameras are monitored for either personal or business circumstances. Shinobi can be used as a Baby Monitor, Construction Site Montage Viewer, Store Camera DVR, and much more!
 
