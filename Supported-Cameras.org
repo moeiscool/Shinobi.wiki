@@ -3,14 +3,14 @@
 |JPEG|Snapshot Image URL|Since the beginning|
 |MJPEG|Motion JPEG Image stream|Since the beginning|
 |H264|MP4 Video made by the camera|14/12/2016|
-|Streamer v1|RTC based stream capture done by a compatible browser. Can be considered as a method for recording local cameras. /Experimental : Currently streams video only. [[https://github.com/moeiscool/Shinobi/issues/9][#9]]/ |26/12/2016|
+|Streamer v1|RTC based stream capture done by a compatible browser. Can be considered as a method for recording local cameras. /Experimental : Currently streams video only, no audio. [[https://github.com/moeiscool/Shinobi/issues/9][#9]]/ |26/12/2016|
 |Local|For USB or Integrated Cameras such as Webcams|27/12/2016|
 
 ** Tested Cameras
 
 |Model|Resolution|Type|Stream URL|Save to|
 |---+---+-----|
-|Alienware R15 Webcam on Firefox for Windows|640x480|Streamer|Login as a Streamer *Currently causes memory, not recommended to use Firefox on Windows* |WebM|
+|Alienware R15 Webcam on Firefox for Windows|640x480|Streamer|Login as a Streamer|WebM|
 |LG GPad on Chrome for Android|640x480|Streamer|Login as a Streamer|WebM|
 |Grandstream GXV3610-FHD|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
 |Grandstream GXV3615|2048x1536|MJPEG|/goform/stream?cmd=get&channel=0|WebM, MP4|
