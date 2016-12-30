@@ -8,7 +8,7 @@ $5 from each person that visits the github page would be enough. Currently all h
 
 # Can't Donate $? That's alright.
 
-Spread the word!, Do bug reports in the Issues, Ask questions and make suggestions on Reddit.. all these are donations in a way :) Also watching the YouTube videos, Liking, and Subscribing to my YouTube Channel will help too :D
+Spread the word!, Do bug reports in the Issues, Ask questions and make suggestions on Reddit.. all these are donations in a way :) Also watching the <a href="https://www.youtube.com/user/MrMoea92">YouTube</a> videos, Liking, and Subscribing to my <a href="https://www.youtube.com/user/MrMoea92">YouTube</a> Channel will help too :D
 
 *Thanks for stopping by!*
 
