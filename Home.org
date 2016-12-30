@@ -15,15 +15,7 @@ Shinobi is serious. Shinobi isn't going to willy nilly a platform just to put up
 This project is meant to tackle the hurdles other platforms chose not to. The best part is that Shinobi will be free.
 
 ** Those who will benefit
-most importantly this software is free. It always will be. This means anyone who can find a use for it will benefit. Business or Personal, Shinobi is a program that is being written for the masses.
-
-** Use of funds
-With living expenses paid for more energy and time can be spent with the development of this epic platform. More time spent, more regular updates.
-
-** [[https://moeiscool.github.io/Shinobi/][Download Now]]
-
-** What it means to Shinobi
-$5 from each person that visits the github page would be enough. Currently all hours spent on Shinobi are entirely voluntary. There is no income from sharing this program with you, so all support means a great deal.
+Most importantly this software is free. It always will be. This means anyone who can find a use for it will benefit. Business or Personal, Shinobi is a program that is being written for the masses.
 
 [[https://www.bountysource.com/teams/shinobi][Bountysource]]
 
