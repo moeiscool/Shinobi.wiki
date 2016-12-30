@@ -1,4 +1,4 @@
-With living expenses paid for: more time can be spent on development. More time spent : more regular updates.
+With living expenses paid for: more time can be spent on development. More time spent = regular updates.
 
 $5 from each person that visits the github page would be enough. Currently all hours spent on Shinobi are entirely voluntary. There is no income from sharing this program with you, so all support means a great deal.
 
