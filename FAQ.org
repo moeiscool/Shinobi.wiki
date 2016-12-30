@@ -1,3 +1,5 @@
+Questions can be asked on the Reddit page https://www.reddit.com/r/ShinobiCCTV/
+
 ** What type of Cameras are supported?
 
 Please view the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
