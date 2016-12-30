@@ -15,4 +15,4 @@ Spread the word!, Do bug reports in the Issues, Ask questions and make suggestio
 -Moe Alam
 
 # Enough Talk! Where's the Download!
-[[https://moeiscool.github.io/Shinobi/][Download Now]]
+https://github.io/moeiscool/Shinobi/
