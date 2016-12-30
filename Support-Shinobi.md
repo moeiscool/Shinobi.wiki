@@ -16,3 +16,6 @@ Spread the word!, Do bug reports in the Issues, Ask questions and make suggestio
 
 # Enough Talk! Where's the Download!
 https://github.com/moeiscool/Shinobi/
+
+# Supported Cameras
+https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras
