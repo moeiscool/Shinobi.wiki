@@ -11,6 +11,7 @@ $5 from each person that visits the github page would be enough. Currently all h
 Spread the word!, Do bug reports in the Issues, Ask questions and make suggestions on Reddit.. all these are donations in a way :) Also watching the YouTube videos, Liking, and Subscribing to my YouTube Channel will help too :D
 
 *Thanks for stopping by!*
+
 -Moe Alam
 
 # Enough Talk! Where's the Download!
