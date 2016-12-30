@@ -1,4 +1,4 @@
-Questions can be asked on the Reddit page https://www.reddit.com/r/ShinobiCCTV/
+Questions can be asked on the [[https://www.reddit.com/r/ShinobiCCTV/][Reddit]] page.
 
 ** What type of Cameras are supported?
 
