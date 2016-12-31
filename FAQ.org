@@ -24,7 +24,7 @@ It does but for some wacky reason the time is off sometimes. I am trying to figu
 
 I set it to reduce the size to 640x480 because when I had 2048x1536 frames some of them didn't even load because it would take so long for the browser to render them and before it could render it would get replaced.. essentially you are getting the stream but you just cant see anything.
 
-** Can I set the mode of my camera (Record, Watch, or Stop) from HTTP?
+** Can I set the mode of my camera (Record, Watch, or Stop) from HTTP? (Trigger a Camera)
 
 Sure. Why not? To set the mode of your camera you can type. Future revisions will require an API key to interface with this.
 
