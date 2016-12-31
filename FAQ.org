@@ -64,7 +64,7 @@ min, minute, minutes, hr, hour, hours, day, or days
 
 Word. I actually have about 14 cameras myself. I had 10 of them running in the demo images you see in the readme on a nooby little macbook. Seemed to be okay to me, but I'm on the same network. When i open up the Task Manager on windows to see my NIC usage the spikes are pretty low... again probably because I'm on the same network. Well the program is in infancy and stress testing is going to need to happen. :)
 
-Why can't I see anything in my camera window? There are no logs.
+** Why can't I see anything in my camera window? There are no logs.
 
 This might mean ffmpeg was unable to start. Please ensure your machine is capable of installing ffmpeg. by running the following commands. Ubuntu's package manager will inform whether or not there is a build available for your flavour of Ubuntu.
 
