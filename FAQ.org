@@ -62,4 +62,4 @@ min, minute, minutes, hr, hour, hours, day, or days
 
 ** Imagine 15 1080p IP cameras, the montage can easily overload the NIC on the server...
 
-Word. I actually have about 14 cameras myself. I had 10 of them running in the demo images you see in the readme on a nooby little macbook. Seemed to be okay to me, but I am on the same network. When i open up the Task Manager on windows to see my NIC usage the spikes are pretty low... again probably because I on the same network. Well the program is in infancy and stress testing is going need to happen. :)
+Word. I actually have about 14 cameras myself. I had 10 of them running in the demo images you see in the readme on a nooby little macbook. Seemed to be okay to me, but I'm on the same network. When i open up the Task Manager on windows to see my NIC usage the spikes are pretty low... again probably because I'm on the same network. Well the program is in infancy and stress testing is going to need to happen. :)
