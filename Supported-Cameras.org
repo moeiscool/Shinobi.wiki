@@ -11,7 +11,7 @@
 |Type|Encoder|Description|
 |---+---+-----|
 |WebM|libvpx|Seems to work without fail so far.|
-|MP4|copy,libx264,libx265|libx264 and libx265 have had issues lately. Looking to resolve asap.|
+|MP4|copy,libx264,libx265|libx264 and libx265 have had issues lately. copy seems to not work when timestamp is enabled. Looking to resolve asap.|
 
 ** Tested Cameras
 
