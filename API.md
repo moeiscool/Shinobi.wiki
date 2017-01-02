@@ -1,4 +1,4 @@
-HTTP Requests that return `JSON` Strings.
+Your `[API KEY]` can be found in under `API` in the dashboard menu. Responses to HTTP Requests return as `JSON` strings.
 
 Get All Monitors
 ```
