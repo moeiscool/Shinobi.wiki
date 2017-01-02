@@ -1,4 +1,4 @@
-Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP Requests return as `JSON` strings. Group key for the default user is `2Df5hBE`.
+Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP Requests return as `JSON` strings. *Group key for the default user is `2Df5hBE`*.
 
 Get all monitors
 ```
