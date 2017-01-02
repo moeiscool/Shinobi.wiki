@@ -1,5 +1,9 @@
 Questions can be asked on the [[https://www.reddit.com/r/ShinobiCCTV/][Reddit]] page.
 
+** Is there an API for it?
+
+Sure. Why wouldn't there be? https://github.com/moeiscool/Shinobi/wiki/API-Access
+
 ** What type of Cameras are supported?
 
 Please view the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
