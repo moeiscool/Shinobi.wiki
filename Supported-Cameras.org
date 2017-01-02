@@ -10,7 +10,7 @@
 
 |Type|Encoder|Description|
 |---+---+-----|
-|WebM|libvpx|Seems to work without fail so far.|
+|WebM|libvpx|Seems to work without fail so far. *If WebM recording does not work please make sure libvpx is installed with ffmpeg* |
 |MP4|copy,libx264,libx265|libx264 and libx265 have had issues lately. copy seems to not work when timestamp is enabled. Looking to resolve asap.|
 
 ** Tested Cameras
@@ -25,3 +25,4 @@
 |Foscam Clone|640x480|MJPEG|/videostream.cgi|WebM, MP4|
 |AXIS Q6034-E|1280x720|H264|/axis-media/media.3gp|WebM, MP4|
 |AOTE IP Camera|640x480|JPEG|/cgi-bin/snapshot.cgi?1|WebM|
+|HikVision DS-2CD2135F-IWS|2048x1536|H264 (camera supports h265 and h265+ but has green artifacts)|/Streaming/Channels/1?tcp|MP4|
