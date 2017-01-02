@@ -1,21 +1,26 @@
 Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP Requests return as `JSON` strings.
 
-Get All Monitors
+Get all monitors
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
 ```
 
-Get a single Monitor by ID
+Get a single monitor by ID
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 ```
 
-Get Events
+Get events
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]
 ```
 
-Get Events for Monitor ID
+Get events for monitor ID
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]
+```
+
+Get event file
+```
+http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
