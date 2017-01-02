@@ -6,7 +6,7 @@ Sure. Head on over to the [[https://github.com/moeiscool/Shinobi/wiki/API-Access
 
 ** What type of Cameras are supported?
 
-Please view the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
+[[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page is what you want.
 
 ** Would it work for a raspberry pi streaming RTSP h264 video?
 
