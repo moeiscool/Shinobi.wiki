@@ -26,24 +26,24 @@ I set it to reduce the size to 640x480 because when I had 2048x1536 frames some 
 
 ** Can I set the mode of my camera (Record, Watch, or Stop) from HTTP? (Trigger a Camera)
 
-Sure. Why not? To set the mode of your camera you can type. Future revisions will require an API key to interface with this.
+Sure. Why not? To set the mode of your camera you can type.
 
 Structure is as follows.
 
 ```
-http://xxx.xxx.xxx.xxx/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[*TIME]/[*TIME INTERVAL]
+http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[*TIME]/[*TIME INTERVAL]
 ```
 
 Here is an example of setting the mode to `record` on a camera with ID `bunny` under group key `2Df5hBE`. It will stay in this mode until changed.
 
 ```
-http://xxx.xxx.xxx.xxx/monitor/2Df5hBE/bunny/record
+http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record
 ```
 
 Setting the mode to `record` on a camera with ID `bunny` for `10 minutes` under group key `2Df5hBE`. It will automatically return to `Disabled` itself after `10 minutes`.
 
 ```
-http://xxx.xxx.xxx.xxx/monitor/2Df5hBE/bunny/record/10/min
+http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record/10/min
 ```
 
 *[MODE]* can be one of the following. 
