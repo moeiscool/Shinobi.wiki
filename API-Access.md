@@ -1,26 +1,26 @@
 Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP Requests return as `JSON` strings. *Group key for the default user is `2Df5hBE`*.
 
-Get all monitors
+**Get all monitors**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
 ```
 
-Get a single monitor by ID
+**Get a single monitor by ID**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 ```
 
-Get events
+**Get events**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]
 ```
 
-Get events for monitor ID
+**Get events for monitor ID**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]
 ```
 
-Get event file
+**Get event file**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
