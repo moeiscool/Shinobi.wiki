@@ -25,4 +25,4 @@ http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]
 http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
 
-*`[API KEY]` Can also be your temporary auth_token on login.*
+*`[API KEY]` Can be your logged in auth_token as well as the API Access key.*
