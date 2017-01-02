@@ -79,3 +79,7 @@ or
 ```
 apt-get install libav-tools
 ```
+
+# I can't record to WebM or MP4
+
+For WebM you need libvpx installed and for MP4 you require libx264 (and libx265 if you want it). Then compile your FFMPEG. Otherwise Ubuntu 16.04 Server should get all the needed libraries with `apt-get install libav-tools`.
