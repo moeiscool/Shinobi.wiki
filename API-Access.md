@@ -1,6 +1,6 @@
 Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP Requests return as `JSON` strings. *Group key for the default user is `2Df5hBE`*.
 
-*`[API KEY]` Can be your logged in auth_token as well as the API Access key.*
+*`[API KEY]` Can also be your logged in auth_token as well as the API Access key.*
 
 **Get all monitors**
 ```
