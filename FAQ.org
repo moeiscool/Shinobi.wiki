@@ -26,9 +26,7 @@ I set it to reduce the size to 640x480 because when I had 2048x1536 frames some 
 
 ** Can I set the mode of my camera (Record, Watch, or Stop) from HTTP? (Trigger a Camera)
 
-Sure. Why not? To set the mode of your camera you can type.
-
-Structure is as follows.
+Sure. Why not? Structure is as follows.
 
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[*TIME]/[*TIME INTERVAL]
