@@ -2,4 +2,4 @@
 |-|-|-|-|
 |Ubuntu 16.04|Apple 13-Inch MacBook T7200 2.0 GHz Intel Core 2 Duo Processor, 2GB RAM, 120GB HDD, White|OS and Hardware being used for development.|iSight Camera does not work in Ubuntu out of the box for this computer.|1/3/2017|
 |Mac OS Sierra|Macbook 2013, i5, 16GB RAM|Earlier build of Shinobi was developed on MacOS Sierra.|Tested a long time ago with a old version of Shinobi.|November 2016|
-|Ubuntu 16.04 ARM|Odroid XU4 (Samsung Exynos5 Octa ARM, 2GB RAM|Uses Ubuntu ARM applicable version of software.|Requires FFMPEG 3.x to be built manually or installed from PPA with all required encoders.|December 2016|
+|Ubuntu 16.04 ARM|Odroid XU4 (Samsung Exynos5 Octa ARM, 2GB RAM|Uses Ubuntu ARM applicable versions of software.|Requires FFMPEG 3.x to be built manually or installed from PPA with all required encoders.|December 2016|
