@@ -1,17 +1,3 @@
-Client-side Tested on :
-
-iPad Mini 2
-Safari
-Chrome
-iPhone 5
-Safari
-Chrome
-Windows 7
-Chrome
-Mac OS Sierra
-Safari
-Chrome
-
 ** Client side
 |Browser|OS|System|Description|Warnings|Date Tested|
 |-|-|-|-|
