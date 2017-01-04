@@ -1,3 +1,5 @@
+|Ubuntu 16.04|[[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md#ubuntu-1604--the-easier-way][Ubuntu 16.04 : The Easier Way]]|
+
 ** Server side
 |OS|System|Description|Warnings|Date Tested|
 |-|-|-|-|
