@@ -19,5 +19,6 @@
 |Safari|iOS|iPhone 5|||December 2016|
 |Chrome|iOS|iPhone 5|||December 2016|
 |Chrome|Windows 7|i7, 16GB RAM|||1/3/2017|
+|FireFox|Windows 7|i7, 16GB RAM||FireFox in general just seems to not work correctly for the dashboard. Streamer works fine.|1/3/2017|
 |Safari|MacOS Sierra|i5, 16GB RAM|||December 2016|
 |Chrome|MacOS Sierra|i5, 16GB RAM|||December 2016|
