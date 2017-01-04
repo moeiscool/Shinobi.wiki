@@ -14,15 +14,15 @@ http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 
 **Get events**
 ```
-http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]
+http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]
 ```
 
 **Get events for monitor ID**
 ```
-http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]
+http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]
 ```
 
 **Get event file**
 ```
-http://xxx.xxx.xxx.xxx/[API KEY]/events/[GROUP KEY]/[MONITOR ID]/[FILENAME]
+http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
