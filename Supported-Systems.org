@@ -1,4 +1,7 @@
+** Recommended Installation Methods
 |Ubuntu 16.04|[[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md#ubuntu-1604--the-easier-way][Ubuntu 16.04 : The Easier Way]]|
+|Mac OS Sierra|[[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md#mac-os--native][Mac OS : Native]]
+|Windows|[[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md#windows-linux-mac-os--vagrant][Windows, Linux, Mac OS : Vagrant]]|
 
 ** Server side
 |OS|System|Description|Warnings|Date Tested|
