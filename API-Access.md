@@ -12,17 +12,17 @@ http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 ```
 
-**Get events**
+**Get videos**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]
 ```
 
-**Get events for monitor ID**
+**Get videos for monitor ID**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]
 ```
 
-**Get event file**
+**Get video file**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
