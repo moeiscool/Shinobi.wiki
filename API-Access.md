@@ -12,7 +12,7 @@ http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 ```
 
-**Get videos**
+**Get videos for group key**
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]
 ```
