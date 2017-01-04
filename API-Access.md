@@ -17,12 +17,12 @@ http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]
 ```
 
-**Get videos for monitor ID**
+**Get videos for monitor ID** - this is how the calendar gets video rows.
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]
 ```
 
-**Get video file**
+**Get video file** - this is how video files are served in the dashboard.
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
