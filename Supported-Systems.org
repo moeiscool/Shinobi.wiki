@@ -22,3 +22,5 @@
 |FireFox|Windows 7|i7, 16GB RAM||FireFox in general just seems to not work correctly for the dashboard. Streamer works fine.|1/3/2017|
 |Safari|MacOS Sierra|i5, 16GB RAM|||December 2016|
 |Chrome|MacOS Sierra|i5, 16GB RAM|||December 2016|
+
+- If you have successfully run Shinobi on a system not listed (client or server). Please send me a PM so I can add it to the list.
