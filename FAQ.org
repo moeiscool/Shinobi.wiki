@@ -90,3 +90,4 @@ Please check your *conf.json*. The timezone may be incorrect. Option *utcOffset*
 - the system's timezone, Example :  America/Vancouver would be *-0800*.
 - the timezone that your SQL database is using (normally the system timezone)
 - null (defaults to system timezone)
+- Remove the option from the *conf.json*. This is the same as setting to null.
