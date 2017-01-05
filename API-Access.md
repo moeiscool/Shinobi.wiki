@@ -34,7 +34,7 @@ http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[TIME]/[TIME INTERVAL]
 ```
 
-Here is an example of setting the mode to *record* on a camera with ID *bunny* under group key *2Df5hBE*. It will stay in this mode until changed.
+Here is an example of setting the mode to **record** on a camera with ID **bunny** under group key **2Df5hBE**. It will stay in this mode until changed.
 
 ```
 http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record
