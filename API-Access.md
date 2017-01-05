@@ -55,7 +55,7 @@ stop = Disabled
 start = Watch-Only
 record = Record
 ```
-*[/*TIME INTERVAL]* can be left blank to use *seconds* or one of the following.
+*[\*TIME INTERVAL]* can be left blank to use *seconds* or one of the following.
 ```
 min, minute, minutes, hr, hour, hours, day, or days
 ```
