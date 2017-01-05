@@ -3,7 +3,7 @@
 |JPEG|Snapshot Image URL|Since the beginning|
 |MJPEG|Motion JPEG Image stream|Since the beginning|
 |H.264|MP4 Video made by the camera|14/12/2016|
-|Streamer v1|RTC based stream capture done by a compatible browser. Can be considered as a method for recording local cameras. /Experimental : Currently streams video only, no audio. [[https://github.com/moeiscool/Shinobi/issues/9][#9]]/ |26/12/2016|
+|Streamer v1|RTC based stream capture done by a compatible browser. Can be considered as a method for recording local cameras. /Experimental : Currently streams video only, no audio. / |26/12/2016|
 |Local|For USB or Integrated Cameras such as Webcams|27/12/2016|
 
 ** Video Recording Formats
