@@ -89,8 +89,8 @@ For *WebM* you need *libvpx* installed and for *MP4* you require *libx264* (and 
 Please check your *conf.json*. The timezone may be incorrect. Option *utcOffset* should be set to *one* of the following:
 - the system's timezone, Example :  America/Vancouver would be *-0800*.
 - the timezone that your SQL database is using (normally the system timezone)
-- null (defaults to system timezone)
-- Remove the option from *conf.json*. This is the same as setting to null.
+- *null* (defaults to system timezone)
+- Remove the option from *conf.json*. This is the same as setting to *null*.
 
 ** Where is conf.json ?
 
