@@ -30,37 +30,7 @@ I set it to reduce the size to 640x480 because when I had 2048x1536 frames some 
 
 ** Can I set the mode of my camera (Record, Watch, or Stop) from HTTP? (Trigger a Camera)
 
-Sure. Why not? Structure is as follows.
-
-```
-http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[*TIME]/[*TIME INTERVAL]
-```
-
-Here is an example of setting the mode to *record* on a camera with ID *bunny* under group key *2Df5hBE*. It will stay in this mode until changed.
-
-```
-http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record
-```
-
-Setting the mode to *record* on a camera with ID *bunny* for *10 minutes* under group key *2Df5hBE*. It will automatically return to *Disabled* itself after *10 minutes*.
-
-```
-http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record/10/min
-```
-
-*[MODE]* can be one of the following. 
-```
-stop, start, record
-```
-```
-stop = Disabled
-start = Watch-Only
-record = Record
-```
-*[*TIME INTERVAL]* can be left blank to use *seconds* or one of the following.
-```
-min, minute, minutes, hr, hour, hours, day, or days
-```
+Sure. Head on over to the [[https://github.com/moeiscool/Shinobi/wiki/API-Access][API Access]] page.
 
 ** Imagine 15 1080p IP cameras, the montage can easily overload the NIC on the server...
 
