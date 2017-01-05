@@ -31,7 +31,7 @@ http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 **Set mode of camera (Record, Watch, or Stop) from HTTP**
 
 ```
-http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[*TIME]/[*TIME INTERVAL]
+http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[TIME]/[TIME INTERVAL]
 ```
 
 Here is an example of setting the mode to *record* on a camera with ID *bunny* under group key *2Df5hBE*. It will stay in this mode until changed.
@@ -40,13 +40,13 @@ Here is an example of setting the mode to *record* on a camera with ID *bunny* u
 http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record
 ```
 
-Setting the mode to *record* on a camera with ID *bunny* for *10 minutes* under group key *2Df5hBE*. It will automatically return to *Disabled* itself after *10 minutes*.
+Setting the mode to **record** on a camera with ID **bunny** for **10 minutes** under group key **2Df5hBE**. It will automatically return to **Disabled** itself after **10 minutes**.
 
 ```
 http://xxx.xxx.xxx.xxx/XXXXXXXXXXXXXXXXX/monitor/2Df5hBE/bunny/record/10/min
 ```
 
-*[MODE]* can be one of the following. 
+**[MODE]** can be one of the following. 
 ```
 stop, start, record
 ```
@@ -55,7 +55,7 @@ stop = Disabled
 start = Watch-Only
 record = Record
 ```
-*[\*TIME INTERVAL]* can be left blank to use *seconds* or one of the following.
+**[TIME INTERVAL]** can be left blank to use *seconds* or one of the following.
 ```
 min, minute, minutes, hr, hour, hours, day, or days
 ```
