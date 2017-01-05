@@ -95,3 +95,7 @@ Please check your *conf.json*. The timezone may be incorrect. Option *utcOffset*
 ** Where is conf.json ?
 
 There is *conf.sample.json* rename it to *conf.json*.
+
+** How do I clear RAM in Ubuntu ?
+
+sudo echo 3 > /proc/sys/vm/drop_caches
