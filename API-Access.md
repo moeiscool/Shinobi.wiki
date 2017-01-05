@@ -28,7 +28,7 @@ http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
 
 
-**Set mode of camera (Record, Watch, or Stop) from HTTP**
+**Set mode of camera (Record, Watch, or Stop) from HTTP** or set to a mode for a period of time before automatically stops.
 
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[TIME]/[TIME INTERVAL]
