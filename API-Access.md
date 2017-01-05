@@ -2,33 +2,36 @@ Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP 
 
 *`[API KEY]` Can also be your logged in auth_token as well as the API Access key.*
 
-**Get all monitors**
+# Get all monitors
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
 ```
 
-**Get a single monitor by ID**
+# Get a single monitor by ID
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
 ```
 
-**Get videos for group key**
+# Get videos for group key
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]
 ```
 
-**Get videos for monitor ID** - this is how the calendar gets video rows.
+# Get videos for monitor ID
+this is how the calendar gets video rows.
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]
 ```
 
-**Get video file** - this is how video files are served in the dashboard.
+# Get video file
+this is how video files are served in the dashboard.
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/videos/[GROUP KEY]/[MONITOR ID]/[FILENAME]
 ```
 
 
-**Set mode of camera (Record, Watch, or Stop) from HTTP** or set to a mode for a period of time before automatically stops.
+# Set mode of camera (Record, Watch, or Stop) from HTTP
+or set to a mode for a period of time before automatically stops.
 
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]/[MODE]/[TIME]/[TIME INTERVAL]
