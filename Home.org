@@ -8,7 +8,7 @@ Open Source means it is open for editing to your liking... and the way its being
 [[https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif]]
 
 ** Help make Shinobi the best Open Source CCTV platform.
-*Currently it Does*
+*Noted Aspects*
 - Records IP Cameras and Local Cameras
 - Streams by WebSocket
 - Save to WebM and MP4
@@ -18,9 +18,83 @@ Open Source means it is open for editing to your liking... and the way its being
  - Get monitors
  -  Change monitor modes : Disabled, Watch, Record
 
-** Those who will benefit
-Most importantly this software is free. It always will be. This means anyone who can find a use for it will benefit. Business or Personal, Shinobi is a program that is being written for the masses.
+** Why make this? Other solutions already exist.
 
+ZoneMinder was the first choice but it proved unstable. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
+
+- *MJPEG streams are beyond unusable in modern applications.*
+    - Essentially with MJPEG you are opening a new stream everytime you create an image with an MJPEG url. Even if you remove this element it will continue to eat resources from the server and client. Only way to deal with it currently is through an `iframe` or `popup`. Neither of which should be considered acceptable.
+    - Shinobi addresses this with `WebSocket` streams. As frames are captured by FFMPEG they are base64 encoded and sent to the client.
+    
+- *JPEG Storage is just a terrible idea.*
+    - Saving each frame as a separate file in JPEG format can have a seriously detrmental effect on storage space and the hardware itself. Hardware is more likely to fail under the stress of continuously saving frames to storage.
+    - Shinobi saves to WebM and MP4 files. While MP4 takes a fair amount of space.. its level of CPU usage during encoding for H.264 streams is just amazing.
+
+- *Using languages that are not needed.*
+    - You'll find that ZoneMinder uses multiple languages to achieve very small results. This probably just because of the time it was written in... but with that said all the devs currently working on it should have addressed these issues and removed unecessary steps, languages, and files. ZoneMinder uses Perl, PHP, JavaScript, C, HTML, CSS, MySQL, and probably more.
+    - Shinobi uses JavaScript, HTML, CSS, and MySQL. Simple right? It should be.
+
+[[https://github.com/moeiscool/Shinobi/wiki/Supported-Systems][Supported Systems]]
+
+[[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md][How to Install and Run]]
+
+** Do
+
+- Fix Pipe error that occasionally occurs. `(appears to be caused by JPEG stream emit or pipe into ffmpeg, MJPEG is not affected)` - this will be addressed by segmenting feature.
+- Save events with blank frames and force real duration instead of based on frame count.
+- better mobile support.
+
+** Donate
+
+If you like Shinobi please consider donating.
+
+[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][Ways you can help support Shinobi]]
+
+** Author
+
+Moe Alam
+
+https://twitter.com/moe_alam
+
+Find me on [[https://discord.gg/mdhmvuH][Discord]]! :) 
+
+** Credits
+
+If you wish to use this software for commercial purposes please consider donating :) If not.. including my name would be nice.
+```
+    Shinobi
+    Copyright (C) 2016-2025 Moe Alam, moeiscool
+
+    This program is free software; you can redistribute it and/or
+    modify it under the terms of the GNU General Public License
+    as published by the Free Software Foundation; either version 2
+    of the License, or (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+    
+    # Libraries Used
+    
+    vbox.css (the framework that does the vertical panel layout) - I honestly don't know who made this, i found it in a zip.
+    jQuery - http://jquery.com/
+    Socket.io - http://socket.io/
+    Bootstrap - http://getbootstrap.com/
+    Moment.js - http://momentjs.com/
+    Livestamp.js - https://mattbradley.github.io/livestampjs/
+    Font Awesome - http://fontawesome.io/
+    Node.js - https://nodejs.org
+    MySQL - https://www.mysql.com/
+    NPM: mysql - https://www.npmjs.com/package/mysql
+    NPM: crypto - https://www.npmjs.com/package/crypto
+    NPM: express - http://expressjs.com/
+    NPM: request - https://www.npmjs.com/package/request
+    NPM: connection-tester - https://www.npmjs.com/package/connection-tester
+    image : shinobi.jpg - the background image on the front page is not mine, there were no credits where i found it. it just looks cool :D
+    
+    and maybe a few others.
+```
 [[https://www.bountysource.com/teams/shinobi][Bountysource]]
 
 [[https://pledgie.com/campaigns/33051][Pledgie]]
