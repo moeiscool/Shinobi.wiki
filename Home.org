@@ -5,14 +5,16 @@ Open Source means it is open for editing to your liking... and the way its being
 
 A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]
 
-** Help make Shinobi the best Open Source CCTV platform out there.
-ZoneMinder is currently the king in Open Source CCTV. This is mainly because there aren't many other choices, and those other choices are just as much of a problem in their own ways.
-
-The age old choice, ZoneMinder, uses resources it doesn't have to. It eats memory and storage space that could have otherwise been left free or used for other data. It saves JPEGs by default.. when the developers have spent 3+ years trying to make it save to a video file (much less space used) and it still doesn't work right.. Also it is horrid in terms of customisation. Not to mention the many bug reports that are neglected or never addressed properly... when they are answered they are in common instances met with "sorry i work on this program only in my free time." which in turn just leaves the issue open for months or even years.
-
-Shinobi is serious. Shinobi isn't going to willy nilly a platform just to put up a pretty website and make skins.
-
-This project is meant to tackle the hurdles other platforms chose not to. The best part is that Shinobi will be free.
+** Help make Shinobi the best Open Source CCTV platform.
+*Currently it Does*
+- Records IP Cameras and Local Cameras
+- Streams by WebSocket
+- Save to WebM and MP4
+ - Other formats will be added after codec choices are less confusing.
+- API
+ - Get videos
+ - Get monitors
+ -  Change monitor modes : Disabled, Watch, Record
 
 ** Those who will benefit
 Most importantly this software is free. It always will be. This means anyone who can find a use for it will benefit. Business or Personal, Shinobi is a program that is being written for the masses.
