@@ -52,7 +52,7 @@ Find me on [[https://discord.gg/mdhmvuH][Discord]]! :)
 
 ** Donate
 
-If you like Shinobi please consider check out the /[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][Ways you can help support Shinobi]]/ page.
+If you like Shinobi please consider checking out the /[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][Ways you can help support Shinobi]]/ page.
 
 ** Credits
 
