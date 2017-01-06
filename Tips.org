@@ -1,6 +1,20 @@
 ** Links
 
-- Rigging up your own motion sensors can be done with these units.
- - [[https://cuddonnet.blogspot.com/2015/04/python-x10-cm19a-usb-driver-software.html][Python X10 CM19A USB Driver Software for Linux]]
+*Rigging up your own motion sensors can be done with these units*
+ - Projects including X10 Cm19a, Python Programming, Home Automation, Ubuntu install scripts, Raspberry Pi auto install and configuration scripts.
+  - [[https://cuddonnet.blogspot.com/2015/04/python-x10-cm19a-usb-driver-software.html][Python X10 CM19A USB Driver Software for Linux]]
+ - cm19a - Control your X10 CM19a Transceiver directly or embed the code in your own application using this Python CM19a driver
+  - [[https://github.com/Cuddon/cm19a]]
+
 
 ** Commands
+
+*Test libx264 with FFMPEG*
+```
+ffmpeg -i rtsp://50.73.56.89/axis-media/media.3gp -f mp4 video.mp4
+```
+
+*Test libvpx with FFMPEG*
+```
+ffmpeg -i rtsp://50.73.56.89/axis-media/media.3gp -f webm video.webm
+```
