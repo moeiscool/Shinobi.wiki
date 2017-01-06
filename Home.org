@@ -3,7 +3,7 @@ It's a fancy way of saying DVR (Digital Video Recorder). Closed-Circuit Televisi
 
 Open Source means it is open for editing to your liking... and the way its being made. It will not be difficult. There are no arbitrary libraries, like mootools, to get in your way.
 
-A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]
+*A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]*
 
 ** Help make Shinobi the best Open Source CCTV platform.
 *Currently it Does*
