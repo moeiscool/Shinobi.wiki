@@ -1,0 +1,6 @@
+** Links
+
+Rigging up your own motion sensors can be done with these units.
+[[https://cuddonnet.blogspot.com/2015/04/python-x10-cm19a-usb-driver-software.html][Python X10 CM19A USB Driver Software for Linux]]
+
+** Commands
