@@ -6,7 +6,7 @@ Open Source means it is open for editing to your liking... and the way its being
 *A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]*
 
 ** What is the aim of Shinobi
-/As Magento is to eCommerce, Shinobi is to CCTV and NVR./ *Simple.*
+As Magento is to /eCommerce/, Shinobi is to /CCTV and NVR./ *Simple.*
 
 [[https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif]]
 
