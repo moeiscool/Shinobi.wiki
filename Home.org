@@ -44,19 +44,17 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - Save events with blank frames and force real duration instead of based on frame count.
 - better mobile support.
 
-** Donate
-
-If you like Shinobi please consider donating.
-
-[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][Ways you can help support Shinobi]]
-
 ** Author
 
 Moe Alam
 
-https://twitter.com/moe_alam
+Follow me on [[https://twitter.com/moe_alam][Twitter]]
 
 Find me on [[https://discord.gg/mdhmvuH][Discord]]! :) 
+
+** Donate
+
+If you like Shinobi please consider check out the /[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][Ways you can help support Shinobi]]/ page.
 
 ** Credits
 
@@ -95,16 +93,3 @@ If you wish to use this software for commercial purposes please consider donatin
     
     and maybe a few others.
 ```
-[[https://www.bountysource.com/teams/shinobi][Bountysource]]
-
-[[https://pledgie.com/campaigns/33051][Pledgie]]
-
-[[https://www.gofundme.com/help-me-fund-my-program][GoFundMe]]
-
-[[https://gitter.im/Shinobi-CCTV/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link][Gitter]]
-
-[[https://twitter.com/ShinobiCCTV][Twitter]]
-
-[[https://www.facebook.com/Shinobi-1223193167773738/?ref=bookmarks][Facebook]]
-
-[[https://www.reddit.com/r/ShinobiCCTV/][Reddit]]
