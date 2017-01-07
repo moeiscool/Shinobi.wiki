@@ -19,7 +19,7 @@ ffmpeg -i rtsp://50.73.56.89/axis-media/media.3gp -f mp4 video.mp4
 ffmpeg -i rtsp://50.73.56.89/axis-media/media.3gp -f webm video.webm
 ```
 
-*Clear RAM in Ubuntu*
+*Clear RAM in Ubuntu* /Must be root to run this even though it has sudo/
 ```
 sudo echo 3 > /proc/sys/vm/drop_caches
 ```
