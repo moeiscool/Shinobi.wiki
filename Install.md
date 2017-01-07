@@ -155,13 +155,24 @@ If you have these already on your system you can skip this step.
 
 9. Then the installer will ask you for the credentials created. The default username is usually `root`.
 
-10. After installation is complete
+10. Copy `conf.sample.json` as another file named `conf.json`.
+    
+    ```
+    cp conf.sample.json conf.json
+    ```
+11. Edit `conf.json` to reflect your sql credentials. I don't reccommend using root.
+    
+    ```
+    nano conf.json
+    ```
+
+12. After installation is complete
 
     ```
     pm2 start camera.js
     ```
 
-17. Open up `http://localhost:8080` in your browser.
+13. Open up `http://localhost:8080` in your browser.
     - *Note :* if you are installed on a remote computer open up the IP in your web browser.
         - `Username : ccio@m03.ca`
         - `Password : password`
@@ -306,8 +317,12 @@ If you have these already on your system you can skip this step.
     ```
     cd ..
     ```
-
-14. Edit `conf.json` to reflect your sql credentials. I don't reccommend using root.
+14. Copy `conf.sample.json` as another file named `conf.json`.
+    
+    ```
+    cp conf.sample.json conf.json
+    ```
+14a. Edit `conf.json` to reflect your sql credentials. I don't reccommend using root.
     
     ```
     nano conf.json
