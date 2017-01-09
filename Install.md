@@ -377,7 +377,7 @@ If you have these already on your system you can skip this step.
 
 # How to Update
 
-These commands overwrite **camera.js**, **web**, and **UPDATE.sh**. If you have made any changes please back them up before running the update command.
+These commands remove and recreate **camera.js**, **web**, and **UPDATE.sh**. If you have made any changes to the source code please back them up before running the update command.
 
 **By Terminal**
 
