@@ -4,6 +4,10 @@ Questions can be asked on the [[https://www.reddit.com/r/ShinobiCCTV/][Reddit]] 
 
 Sure. Head on over to the [[https://github.com/moeiscool/Shinobi/wiki/API-Access][API Access]] page.
 
+How do I update?
+
+Please have a look a the [[https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update][Install]] page.
+
 ** What type of Cameras are supported?
 
 [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page is what you want.
