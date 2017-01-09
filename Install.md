@@ -377,6 +377,8 @@ If you have these already on your system you can skip this step.
 
 # How to Update
 
+These commands overwrite **camera.js**, **web**, and **UPDATE.sh**. If you have made any changes please back them up before running the update command.
+
 **By Terminal**
 
 navigate to the directory where `Shinobi` is then run the following command. *This command only works for those with builds from 8/Jan/2017 and after*
@@ -387,7 +389,6 @@ chmod +x UPDATE.sh&&./UPDATE.sh
 
 **By API**
 
-This overwrites **camera.js**, **web**, and **UPDATE.sh** 
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
 ```
