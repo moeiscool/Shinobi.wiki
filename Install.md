@@ -377,12 +377,8 @@ If you have these already on your system you can skip this step.
 
 # How to Update
 
-- Overwrite old files.
-
-`SQL Database`
-
-- *Rare, please ensure that your structure is actually out of date before doing this.*
-
-- Backup your SQL data.
-
-- Run `framework.sql` in your mysql client.
+**By API**
+This overwrites **camera.js**, **web**, and **UPDATE.sh** 
+```
+http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
+```
