@@ -2,6 +2,12 @@ Your `[API KEY]` can be found in `API` in the dashboard menu. Responses to HTTP 
 
 *`[API KEY]` Can also be your logged in auth_token as well as the API Access key.*
 
+# Update Shinobi from the this repository.
+This overwrites *camera.js*, *web*, and *UPDATE.sh* 
+```
+http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
+```
+
 # Get all monitors
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
