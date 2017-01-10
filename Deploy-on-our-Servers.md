@@ -1,1 +1,1 @@
-Head on over to https://cloudcam.io and check out hosting options.
+Options coming soon! See the work in progress at https://cloudcam.io
