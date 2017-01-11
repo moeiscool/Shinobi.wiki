@@ -1,3 +1,3 @@
-Options coming soon! See the work in progress at https://cloudcam.io
+By ordering through the options provided on https://cloudcam.io. Please follow instructions during checkout.
 
-Please turn off your Ad blocker to help support development.
+Shinobi will have simpler solutions in the near future!
