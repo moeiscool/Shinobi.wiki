@@ -6,6 +6,8 @@
  - cm19a - Control your X10 CM19a Transceiver directly or embed the code in your own application using this Python CM19a driver
   - [[https://github.com/Cuddon/cm19a]]
 
+- About Node.js Streams
+ - https://github.com/substack/stream-handbook
 
 ** Commands
 
