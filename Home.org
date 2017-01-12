@@ -38,10 +38,12 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
     - Shinobi uses JavaScript, HTML, CSS, and MySQL. Simple right? It should be.
 
 - *Using outdated or troublesome libraries.*
- - Some javascript functions are used from Mootools.. yes. The horrid library that refuses to play nice with jQuery.. and the API is done with an added library called CakePHP.
+ - Mootools, need I say more? and the API is done with an added library called CakePHP... just.. why?
 
 - *Outdated methods*
- - Continuously hammering the database just to see if you have one new event is kind of dumb. I know this program was written a long time ago but it should already have had websockets added and interval refreshes removed completely before 2014.
+ - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
+
++70 devs and gaining +$900/month in donations.. they should have gotten somewhere. This is why Shinobi had to be born.
 
 [[https://github.com/moeiscool/Shinobi/wiki/Supported-Systems][Supported Systems]]
 
