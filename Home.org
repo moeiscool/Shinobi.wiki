@@ -3,6 +3,8 @@ CCTV stands for Closed-Circuit Television. It's also a fancy way of saying DVR, 
 
 Open Source means it is open for editing to your liking... and the way its being made. It will not be difficult. There are no arbitrary libraries, like mootools, to get in your way.
 
+If you really wanted you could rebuild the client side from scratch, just include socket.io, set the transport to websocket and connect to your shinobi server.
+
 *A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]*
 
 ** What is the aim of Shinobi
