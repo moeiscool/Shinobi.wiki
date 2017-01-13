@@ -96,7 +96,7 @@ If you have these already on your system you can skip this step.
     cp conf.sample.json conf.json
     ```
 
-9. Set your timezone in `conf.json`. **This is important**
+9. Set your timezone in `conf.json`. **This is important if your event times are not matching.**
 
     ```
     "utcOffset":"-0800"
@@ -166,7 +166,7 @@ If you have these already on your system you can skip this step.
     ```
     cp conf.sample.json conf.json
     ```
-11. Set your timezone in `conf.json`. **This is important**
+11. Set your timezone in `conf.json`. **This is important if your event times are not matching.**
 
     ```
     "utcOffset":"-0800"
