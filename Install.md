@@ -96,13 +96,19 @@ If you have these already on your system you can skip this step.
     cp conf.sample.json conf.json
     ```
 
-9. Run `npm start` from your `Shinobi` directory to start the Shinobi App.
+9. Set your timezone in `conf.json`. **This is important**
+
+    ```
+    "utcOffset":"-0800"
+    ```
+
+10. Run `npm start` from your `Shinobi` directory to start the Shinobi App.
 
     ```
     npm start
     ```
 
-10. Open up `http://localhost:8080` in your browser.
+11. Open up `http://localhost:8080` in your browser.
     - *Note :* if you are installed on a remote computer open up the IP in your web browser.
         - `Username : ccio@m03.ca`
         - `Password : password`
@@ -160,19 +166,24 @@ If you have these already on your system you can skip this step.
     ```
     cp conf.sample.json conf.json
     ```
-11. Edit `conf.json` to reflect your sql credentials. I don't reccommend using root.
+11. Set your timezone in `conf.json`. **This is important**
+
+    ```
+    "utcOffset":"-0800"
+    ```
+12. Edit `conf.json` to reflect your sql credentials. I don't reccommend using root.
     
     ```
     nano conf.json
     ```
 
-12. After installation is complete
+13. After installation is complete
 
     ```
     pm2 start camera.js
     ```
 
-13. Open up `http://localhost:8080` in your browser.
+14. Open up `http://localhost:8080` in your browser.
     - *Note :* if you are installed on a remote computer open up the IP in your web browser.
         - `Username : ccio@m03.ca`
         - `Password : password`
