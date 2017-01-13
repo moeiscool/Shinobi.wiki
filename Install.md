@@ -338,11 +338,12 @@ If you have these already on your system you can skip this step.
     ```
     nano conf.json
     ```
-    - Contents of default `conf.json` file, located in the main directory.
+14b. Set your timezone in `conf.json`. **This is important if your event times are not matching.**
 
     ```
-    {"host":"127.0.0.1","user":"majesticflame","password":"","database":"ccio"}
+    "utcOffset":"-0800"
     ```
+
 <b>Install Libraries</b>
 
 15. Run `npm install` while in the main directory. This will install the libraries Shinobi needs.
