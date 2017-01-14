@@ -14,10 +14,8 @@ Also going here with your AdBlocker Off will help :) https://moeiscool.github.co
 
 -Moe Alam
 
-<a href="https://shinobicctv.herokuapp.com/"><img src="https://a.slack-edge.com/5eb00/img/landing/where_work_happens/logo-dark-blue.png"></a>
-<center>
-<a href="https://www.youtube.com/user/MrMoea92">YouTube</a> - <a href="https://twitter.com/ShinobiCCTV">Twitter</a> - <a href="https://www.facebook.com/Shinobi-1223193167773738/?ref=bookmarks">Facebook</a> - <a href="https://www.reddit.com/r/ShinobiCCTV/"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/Reddit_logo_and_wordmark.svg/150px-Reddit_logo_and_wordmark.svg.png"></a>
-</center>
+<a href="https://shinobicctv.herokuapp.com/"><img src="https://a.slack-edge.com/5eb00/img/landing/where_work_happens/logo-dark-blue.png"></a> <a href="https://www.reddit.com/r/ShinobiCCTV/"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/Reddit_logo_and_wordmark.svg/150px-Reddit_logo_and_wordmark.svg.png"></a>
+<a href="https://www.youtube.com/user/MrMoea92">YouTube</a> - <a href="https://twitter.com/ShinobiCCTV">Twitter</a> <a href="https://www.facebook.com/Shinobi-1223193167773738/?ref=bookmarks">Facebook</a>
 
 # Enough Talk! Where's the Download!
 https://moeiscool.github.com/Shinobi/
