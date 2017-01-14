@@ -4,6 +4,10 @@ Questions can be asked on the [[https://discord.gg/mdhmvuH][Discord]] community 
 
 Sure. Head on over to the [[https://github.com/moeiscool/Shinobi/wiki/API-Access][API Access]] page.
 
+** Where can I make feature requests?
+
+In the #suggestions channel on [[https://shinobicctv.herokuapp.com/][Slack]]
+
 ** How do I update?
 
 Please have a look a the [[https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update][Install]] page.
