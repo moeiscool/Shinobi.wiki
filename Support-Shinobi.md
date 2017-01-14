@@ -22,3 +22,6 @@ https://moeiscool.github.com/Shinobi/
 
 # Supported Cameras
 https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras
+
+# Supported Systems
+https://github.com/moeiscool/Shinobi/wiki/Supported-Systems
