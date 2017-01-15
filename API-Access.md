@@ -10,12 +10,12 @@ http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
 
 # Embedding Streams
 ```
-http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]
+http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]
 ```
 
 *Method for streaming by URL in the browser or on a page without jquery*
 ```
-http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/jquery
+http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]/jquery
 ```
 
 # Get all monitors
