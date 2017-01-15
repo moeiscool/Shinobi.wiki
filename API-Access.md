@@ -23,6 +23,17 @@ It's good for :
 - In an `iframe`
 - On a page `without jQuery`
 
+You can embed with jQuery like this
+```
+$.get('http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]',function(data){ $('body').append(data) })
+```
+
+You **cannot** use the URL like this
+```
+<img src="http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]">
+```
+
+
 # Get all monitors
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
