@@ -6,7 +6,8 @@ $5 from each person that visits the github page would be enough. Currently all h
  
 # Can't Donate $? That's alright.
 
-Spread the word!, Do bug reports in the <a href="https://github.com/moeiscool/Shinobi/issues">Issues</a>, Ask questions and make suggestions on Slack and Reddit. All these are donations in a way :) Also going here with your AdBlocker Off, and to just click a few of the ads. **One Ad click from every visitor will be tremendously helpful and it would take less time than actually going through a donation engine** :D  <a href="https://moeiscool.github.com/Shinobi/"><img src="https://github.com/moeiscool/Shinobi/blob/master/web/libs/img/icon/favicon-16x16.png?raw=true"></a> https://moeiscool.github.com/Shinobi/
+Spread the word!, Do bug reports in the <a href="https://github.com/moeiscool/Shinobi/issues">Issues</a>, Ask questions and make suggestions on Slack and Reddit. All these are donations in a way :) Also going here with your AdBlocker Off, and to just click a few of the ads. **One Ad click from every visitor will be tremendously helpful and it would take less time than actually going through a donation engine** :D
+<a href="https://moeiscool.github.com/Shinobi/"><img src="https://github.com/moeiscool/Shinobi/blob/master/web/libs/img/icon/favicon-16x16.png?raw=true"></a> https://moeiscool.github.com/Shinobi/
 
 Watching the <a href="https://www.youtube.com/user/MrMoea92">YouTube</a> videos will help too :D
 
