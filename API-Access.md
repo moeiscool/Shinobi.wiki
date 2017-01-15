@@ -19,7 +19,7 @@ You can add jQuery with this method.
 http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]/jquery
 ```
 It's good for :
-- URL in the `browser`
+- Direct access from a `browser tab`
 - In an `iframe`
 - On a page `without jQuery`
 
