@@ -14,7 +14,10 @@ Embedding a websocket stream can be done through an iframe or using a GET reques
 http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]
 ```
 
-Method for streaming by **URL in the browser**, **in an iframe** or **on a page without jquery**
+You can add jQuery with this method. It's good for :
+- URL in the `browser`
+- In an `iframe`
+- On a page `without jQuery`
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]/jquery
 ```
