@@ -9,7 +9,7 @@ http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
 ```
 
 # Embedding Streams
-Embedding a websocket stream can be done through an iframe or using a GET request. You can even proxy it through another web engine because the embed URL will only start a stream after it gets the web socket library.
+Embedding a websocket stream can be done through an iframe or using a GET request. You can even proxy it through another web engine because the embed URL will only start a stream after it gets the websocket library.
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]
 ```
