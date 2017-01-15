@@ -13,7 +13,7 @@ http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
 http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]
 ```
 
-*To test directly in the browser or on a page without jquery*
+*Method for streaming by URL in the browser or on a page without jquery*
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/jquery
 ```
