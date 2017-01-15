@@ -8,6 +8,16 @@ This overwrites **camera.js**, **web**, and **UPDATE.sh**
 http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
 ```
 
+# Embedding Streams
+```
+http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]
+```
+
+*To test go to*
+```
+http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/jquery
+```
+
 # Get all monitors
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
