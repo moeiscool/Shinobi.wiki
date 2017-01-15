@@ -28,6 +28,11 @@ You can embed with jQuery like this
 $.get('http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]',function(data){ $('body').append(data) })
 ```
 
+You can use it in an iframe like this
+```
+<iframe src="http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]/jquery|iframe"></iframe
+```
+
 You **cannot** use the URL like this
 ```
 <img src="http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]">
