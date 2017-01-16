@@ -24,4 +24,4 @@ Here are some *available options*.
 |videosDir|yes|string|default is *videos* in the Shinobi directory.|
 |port|no|int|Port that is used for the Shinobi server instance.|
 |utcOffset|no|string|Timezone that matches your SQL database.|
-|db|no|object| *host* , *user* , *password* , *database* , and *port* are set in this object. All are required.|
+|db|no|object| *host* , *user* , *password* , *database* , and *port* are set in this object. /All are required./|
