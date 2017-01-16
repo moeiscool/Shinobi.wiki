@@ -22,6 +22,11 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 |Options|Required|Type|Description|
 |-|-|-|
 |videosDir|no|string|default is *videos* in the Shinobi directory.|
-|port|yes|int|Port that is used for the Shinobi server instance.|
+|port|yes|int|Port that is used for the Shinobi server instance. Default is *8080*|
 |utcOffset|yes|string|Timezone that matches your SQL database.|
-|db|yes|object| *host* , *user* , *password* , *database* , and *port* are set in this object. /All are required./ |
+|db|yes|object|The login information for the SQL database|
+|db.host|yes|string|The IP address or domain name. Default is *127.0.0.1* |
+|db.user|yes|string|The user name. Default is *majesticflame*. |
+|db.password|yes|string|The password. Default is /no password./ |
+|db.database|yes|string|The database name. Default is *ccio*. |
+|db.port|yes|int|The port number for Shinobi. Default is *3306*. |
