@@ -32,7 +32,7 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 |db.database |yes|string|The database name. Default is *ccio*. |
 |db.port |yes|int|The port number for Shinobi. Default is *3306*. |
 
-** Changing Default Login
+* Changing Default Login
 
 1. Login
 
