@@ -27,4 +27,4 @@
 |AOTE IP Camera|640x480|JPEG|/cgi-bin/snapshot.cgi?1|WebM||
 |HikVision DS-2CD2135F-IWS|2048x1536|H264|/Streaming/Channels/1?tcp|MP4|Camera supports h265 and h265+ but has green artifacts|
 |YI Home Camera|1280x720|H264|/ch0_0.h264||Requires a Mod to run. [[https://github.com/fritz-smh/yi-hack][fritz-smh/yi-hack]]|
-|Wansview W3 (X-Series)||H264|/live/ch0|Tested on port 554|
+|Wansview W3 (X-Series)||H264|/live/ch0|MP4|Tested on port 554|
