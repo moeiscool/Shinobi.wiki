@@ -1,3 +1,4 @@
+** conf.json
 *conf.json* is the file that you create from *conf.sample.json* during the install process using the following command from inside the Shinobi directory.
 ```
 cp conf.sample.json conf.json
