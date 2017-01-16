@@ -1,0 +1,27 @@
+*conf.json* is the file that you create from *conf.sample.json* during the install process using the following command from inside the Shinobi directory.
+```
+cp conf.sample.json conf.json
+```
+
+Anyway! on to what's really important. What's in the file itself. This is the contents of *conf.sample.json*.
+```
+{
+  "port": 8080,
+  "utcOffset":"-0800",
+  "db": {
+    "host": "127.0.0.1",
+    "user": "majesticflame",
+    "password": "",
+    "database": "ccio",
+    "port":3306
+  }
+}
+```
+
+Here are some *available options*.
+|Options|Optional|Type|Description|
+|-|-|-|
+|videosDir|yes|string|default is *videos* in the Shinobi directory.|
+|port|no|int|Port that is used for the Shinobi server instance.|
+|utcOffset|no|string|Timezone that matches your SQL database.|
+|db|no|object| *host* , *user* , *password* , *database* , and *port* are set in this object. All are required.|
