@@ -21,7 +21,8 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 
 *** Available Options for conf.json
 |Options|Required|Type|Description|
-|-|-|-|
+|-|
+|updateKey|no|string|For updating by [[https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update][API]].|
 |videosDir|no|string|default is *videos* in the Shinobi directory. Leave it undefined or *null* to use default.|
 |port|yes|int|Port that is used for the Shinobi server instance. Default is *8080* |
 |utcOffset|yes|string|Timezone that matches your SQL database.|
