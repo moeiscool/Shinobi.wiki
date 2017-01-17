@@ -38,6 +38,10 @@ You **cannot** use the URL like this
 <img src="http://xxx.xxx.xxx.xxx/[API KEY]/embed/[GROUP KEY]/[MONITOR ID]">
 ```
 
+**Embedding on WordPress?** You may need to set jQuery like this before the embed code for the feature to work.
+```
+$=jQuery
+```
 
 # Get all monitors
 ```
