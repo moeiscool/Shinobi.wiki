@@ -64,7 +64,7 @@ Moe Alam
 
 Follow me on [[https://twitter.com/moe_alam][Twitter]]
 
-Find me on [[https://discord.gg/mdhmvuH][Discord]]! :) 
+Find me on [[https://shinobicctv.herokuapp.com/][Slack]]! :) 
 
 ** Donate
 
