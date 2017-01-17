@@ -11,7 +11,7 @@ All these are donations in a way :)
 - Spread the word!
 - Do bug reports in the <a href="https://github.com/moeiscool/Shinobi/issues">Issues</a>
 - Ask questions and make suggestions on Slack and Reddit
-- Checking out <a href="https://unmetered.online">UNMETERED</a>.
+- Checking out <a href="https://unmetered.online">UNMETERED</a> (My brother's brand)
 - Going to <a href="https://moeiscool.github.com/Shinobi/"><img src="https://github.com/moeiscool/Shinobi/blob/master/web/libs/img/icon/favicon-16x16.png?raw=true"></a> https://moeiscool.github.com/Shinobi/ with your **AdBlocker Off** will be tremendously helpful and it would take less time than actually going through a donation engine** :D
 
 
