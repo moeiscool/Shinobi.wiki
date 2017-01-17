@@ -400,7 +400,8 @@ chmod +x UPDATE.sh&&./UPDATE.sh
 
 
 **By API**
-
+`updateKey` can be set in `conf.json`.
+https://github.com/moeiscool/Shinobi/wiki/Configuration
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/update/[UPDATE KEY]
 ```
