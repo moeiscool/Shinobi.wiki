@@ -30,4 +30,4 @@
 |Wansview W3 (X-Series)||H264|/live/ch0|MP4|Tested on port 554|
 
 ** Public Camera Streams
-I suggest testing with [[http://camelive.info/][one of these]] if you don't have your own camera yet. Courtesy of [[http://camelive.info/][camlive.info]]. Shinobi is not affiliated with camlive.info.
+I suggest testing with [[http://camelive.info/][one of these]] if you don't have your own camera yet. Courtesy of [[http://camelive.info/][camlive.info]] and camera stream publishers. Shinobi is not affiliated with camlive.info.
