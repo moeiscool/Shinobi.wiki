@@ -1,12 +1,14 @@
-** Links
+* Links
+*** Test Camera streams
+I suggest testing with [[http://camelive.info/][one of these]] if you don't have your own camera yet. Courtesy of [[http://camelive.info/][camlive.info]]. Shinobi is not affiliated with camlive.info.
 
-*Rigging up your own motion sensors can be done with the CM19a*
+*** Rigging up your own motion sensors can be done with the CM19a
  - Projects including X10 Cm19a, Python Programming, Home Automation, Ubuntu install scripts, Raspberry Pi auto install and configuration scripts.
   - [[https://cuddonnet.blogspot.com/2015/04/python-x10-cm19a-usb-driver-software.html][Python X10 CM19A USB Driver Software for Linux]]
  - cm19a - Control your X10 CM19a Transceiver directly or embed the code in your own application using this Python CM19a driver
   - [[https://github.com/Cuddon/cm19a]]
 
-*About Node.js Streams*
+*** About Node.js Streams
 - [[https://github.com/substack/stream-handbook][substack/stream-handbook]]
 
 ** Commands
