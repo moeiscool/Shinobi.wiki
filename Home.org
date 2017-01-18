@@ -50,7 +50,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - *Delaying more than necessary*
  - Zoneminder has +70 devs and gaining +$900/month in donations.. they should have gotten somewhere with all of these issues if not eliminated them at least 4 years ago.
 
-*These are the main reasons why Shinobi had to be born.* I could not wait any longer and the thought of donating to a team that ignores 4(+) year old requests seemed like a fools bet.
+*These are the main reasons why Shinobi had to be born.* I couldn't wait any longer and the thought of donating to a team that ignores 4(+) year old issues seemed like a fools bet.
 
 "/Sounds like a lot of complaining? Yah, I know. So I went and did something about it./"
 
