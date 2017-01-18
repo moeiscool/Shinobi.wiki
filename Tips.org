@@ -1,6 +1,6 @@
 * Links
 *** Test Camera streams
-I suggest testing with [[http://camelive.info/][one of these]] if you don't have your own camera yet. Courtesy of [[http://camelive.info/][camlive.info]]. Shinobi is not affiliated with camlive.info.
+I suggest testing with [[http://camelive.info/][one of these]] if you don't have your own camera yet. Courtesy of [[http://camelive.info/][camlive.info]].
 
 *** Rigging up your own motion sensors can be done with the CM19a
  - Projects including X10 Cm19a, Python Programming, Home Automation, Ubuntu install scripts, Raspberry Pi auto install and configuration scripts.
