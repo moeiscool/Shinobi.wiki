@@ -12,7 +12,6 @@ Shinobi can be used as a Baby Monitor, Construction Site Montage Viewer, Store C
 
 [[https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif]]
 
-** Help make Shinobi the best Open Source CCTV platform.
 *Noted Aspects*
 - Records IP Cameras and Local Cameras
 - Streams by WebSocket
@@ -68,7 +67,7 @@ Follow me on [[https://twitter.com/moe_alam][Twitter]]
 
 Find me on [[https://shinobicctv.herokuapp.com/][Slack]]! :) 
 
-** Donate
+** Help make Shinobi the best Open Source CCTV platform.
 
 If you like Shinobi please check out some /[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][ways you can help support Shinobi]]/.
 
