@@ -12,6 +12,7 @@
 |Ubuntu 16.04 ARM|Odroid XU4 (Samsung Exynos5 Octa ARM, 2GB RAM|Uses Ubuntu ARM applicable versions of software.|Requires FFMPEG 3.x to be built manually or installed from PPA with all required encoders.|December 2016|
 |Linux Mint 18.1|Lenovo Yoga 11E laptop|Followed installation instructions for Ubuntu 16.04. *Thanks jm93944* ||1/16/2017|
 |Debian 8| "Intel Something" 4 core, 8GB RAM| *Thanks mrproper* ||1/19/2017|
+|Puppy Linux 6.0.5|Intel T2400 2 Cores @ 1.83GHz, 4GB RAM| *Thanks rockedge* ||1/19/2017|
 
 ** Tested Client side
 |Browser|OS|System|Description|Warnings|Date Tested|
