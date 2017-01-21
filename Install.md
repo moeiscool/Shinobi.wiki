@@ -1,5 +1,12 @@
 Find videos about Shinobi on YouTube : https://www.youtube.com/user/MrMoea92
 
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#windows-linux-mac-os--vagrant">Windows, Linux, Mac OS : Vagrant</a>
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#windows-linux-mac-os--plain-virtualbox">Windows, Linux, Mac OS : Plain VirtualBox</a>
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#mac-os--native">Mac OS : Native</a>
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#ubuntu-1604--the-easier-way">Ubuntu 16.04 : The Easier Way</a>
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#ubuntu-1604--the-harder-way">Ubuntu 16.04 : The Harder Way</a>
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update">How to Update</a>
+
 # Windows, Linux, Mac OS : Vagrant
 
 This sets up an Ubuntu 16.04 Virtual Machine running on `VirtualBox` and uses `Vagrant` to setup and configure everything in one command.
