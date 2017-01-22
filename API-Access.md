@@ -48,6 +48,11 @@ $=jQuery
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]
 ```
 
+# Get all started monitors
+```
+http://xxx.xxx.xxx.xxx/[API KEY]/smonitor/[GROUP KEY]
+```
+
 # Get a single monitor by ID
 ```
 http://xxx.xxx.xxx.xxx/[API KEY]/monitor/[GROUP KEY]/[MONITOR ID]
