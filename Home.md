@@ -1,11 +1,11 @@
-** What is CCTV? What is Open Source?
+# What is CCTV? What is Open Source?
 CCTV stands for Closed-Circuit Television. It's also a fancy way of saying DVR, Digital Video Recorder. It's a system in which multiple cameras can be watched or recorded for either personal or business circumstances.
 
 Open Source means it is open for editing to your liking... and the way its being made. It will not be difficult. There are no arbitrary libraries, like mootools, to get in your way. Be aware that open source does not mean free. Shinobi just happens to be free as well.
 
 *A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]*
 
-** What is the aim of Shinobi
+# What is the aim of Shinobi
 Shinobi can be used as a Baby Monitor, Construction Site Montage Viewer, Store Camera DVR, and much more. I suppose the simplest way of saying it is *As Magento is to eCommerce, Shinobi is to CCTV.*
 
 [[https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif]]
@@ -21,7 +21,7 @@ Shinobi can be used as a Baby Monitor, Construction Site Montage Viewer, Store C
  - Change monitor modes : Disabled, Watch, Record
  - Embedding streams
 
-** Why make this? Other solutions already exist.
+# Why make this? Other solutions already exist.
 
 ZoneMinder was the first choice but it proved unstable. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
 
@@ -57,7 +57,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 [[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md][How to Install and Run]]
 
 
-** Author
+# Author
 
 Moe Alam
 
@@ -65,11 +65,11 @@ Follow me on [[https://twitter.com/moe_alam][Twitter]]
 
 Find me on [[https://shinobicctv.herokuapp.com/][Slack]]! :) 
 
-** Help make Shinobi the best Open Source CCTV platform.
+# Help make Shinobi the best Open Source CCTV platform.
 
 If you like Shinobi please check out some /[[https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi][ways you can help support Shinobi]]/.
 
-** Credits
+# Credits
 
 If you wish to use this software for commercial purposes please consider donating :) If not.. including my name would be nice.
 ```
