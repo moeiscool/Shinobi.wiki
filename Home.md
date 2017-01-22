@@ -3,12 +3,12 @@ CCTV stands for Closed-Circuit Television. It's also a fancy way of saying DVR, 
 
 Open Source means it is open for editing to your liking... and the way its being made. It will not be difficult. There are no arbitrary libraries, like mootools, to get in your way. Be aware that open source does not mean free. Shinobi just happens to be free as well.
 
-*A Quick Look at Shinobi [[https://www.youtube.com/watch?v=Z2hr5E8w8Q8][on YouTube]]*
+*A Quick Look at Shinobi <a href="https://www.youtube.com/watch?v=Z2hr5E8w8Q8">YouTube</a>*
 
 # What is the aim of Shinobi
 Shinobi can be used as a Baby Monitor, Construction Site Montage Viewer, Store Camera DVR, and much more. I suppose the simplest way of saying it is *As Magento is to eCommerce, Shinobi is to CCTV.*
 
-[[https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif]]
+<img src="https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif">
 
 *Noted Aspects*
 - Records IP Cameras and Local Cameras
@@ -52,18 +52,18 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 
 "/Sounds like a lot of complaining? Yah, I know. So I went and did something about it./"
 
-[[https://github.com/moeiscool/Shinobi/wiki/Supported-Systems][Supported Systems]]
+<a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
-[[https://github.com/moeiscool/Shinobi/blob/master/INSTALL.md][How to Install and Run]]
+<a href="https://github.com/moeiscool/Shinobi/wiki/Install">How to Install and Run</a>
 
 
 # Author
 
 Moe Alam
 
-Follow me on [[https://twitter.com/moe_alam][Twitter]]
+Follow me on <a href="https://twitter.com/moe_alam">Twitter</a>
 
-Find me on [[https://shinobicctv.herokuapp.com/][Slack]]! :) 
+Find me on <a href="https://shinobicctv.herokuapp.com/">Slack</a>! :) 
 
 # Help make Shinobi the best Open Source CCTV platform.
 
