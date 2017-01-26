@@ -389,12 +389,15 @@ If you have these already on your system you can skip this step.
     ```
     npm install pm2 -g
     ```
+
     then to start : 
+
     ```
     pm2 start camera.js
     ```
-    - run `pm2 logs` to see the console for any errors.
-    - `forever` is another program to daemonize, but i've had more success with `pm2`.
+
+  - run `pm2 logs` to see the console for any errors.
+  - `forever` is another program to daemonize, but i've had more success with `pm2`.
 
 # How to Update
 
