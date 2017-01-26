@@ -14,7 +14,9 @@ This sets up an Ubuntu 16.04 Virtual Machine running on `VirtualBox` and uses `V
 1. Open `Terminal`.
 
 2. Download the repo via GIT
-`git clone git@github.com:moeiscool/Shinobi.git -o github ./Shinobi`
+```
+git clone git@github.com:moeiscool/Shinobi.git -o origin
+```
 
 3. Download and Install Vagrant
 https://www.vagrantup.com/downloads.html
@@ -76,7 +78,7 @@ If you have these already on your system you can skip this step.
 4. Download the repo via GIT
 
     ```
-    git clone git@github.com:moeiscool/Shinobi.git -o github ./Shinobi`
+    git clone git@github.com:moeiscool/Shinobi.git -o origin
     ```
 
 5. Import the `sql/framework.sql` SQL file, it will create a database called `ccio`
@@ -381,9 +383,8 @@ If you have these already on your system you can skip this step.
     ifconfig
     ```
 
-<b>Optional for some OS</b>
+<b>PM2  is needed to use UPDATE.sh and to Daeomonize the process</b>
 
-- To daemonize the process install pm2 with 
     ```
     npm install pm2 -g
     ```
