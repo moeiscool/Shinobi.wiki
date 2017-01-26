@@ -9,6 +9,7 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 {
   "port": 8080,
   "utcOffset":"-0800",
+  "DropboxAddKey":"XXXXXXXXXXXX",
   "db": {
     "host": "127.0.0.1",
     "user": "majesticflame",
