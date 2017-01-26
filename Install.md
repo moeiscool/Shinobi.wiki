@@ -161,6 +161,7 @@ If you have these already on your system you can skip this step.
     ```
     
 7. Execute `INSTALL.sh`. Run :
+ - This installs `libav-tools`, `nodejs`, `npm`, and `mysql-server`
 
     ```
     ./INSTALL.sh
