@@ -24,6 +24,7 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 |Options|Required|Type|Description|
 |-|
 |updateKey|no|string|For updating by [[https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update][API]].|
+|streamDir|no|string|default is *streams* in the Shinobi directory. Leave it undefined or *null* to use default.|
 |videosDir|no|string|default is *videos* in the Shinobi directory. Leave it undefined or *null* to use default.|
 |DropboxAppKey|no|string|Future releases will hide dropbox functions when this key is left null. |
 |port|yes|int|Port that is used for the Shinobi server instance. Default is *8080* |
