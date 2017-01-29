@@ -1,6 +1,6 @@
 ** Input Methods
 
-|Type|Description|Added|
+|Type|Description|
 |---+---+-----|
 |JPEG|Snapshot Image URL|
 |MJPEG|Motion JPEG Image stream|
