@@ -8,8 +8,7 @@
 |Streamer v1|RTC based stream capture done by a compatible browser. Can be considered as a method for recording local cameras. /Experimental : Currently streams video only, no audio./ |
 |Local|For USB or Integrated Cameras such as Webcams|
 
-** Output Methods
-*** Stream Types
+** Output Methods (Stream Types)
 
 |Type|Description|
 |---+---+-----|
