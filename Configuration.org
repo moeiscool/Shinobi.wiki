@@ -23,7 +23,7 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 *** Available Options for conf.json
 |Options|Required|Type|Description|
 |-|
-|defaultMjpeg|no|string|A path leading to a JPEG file. This default image is needed for when the camera cannot provide frames.||
+|defaultMjpeg|no|string|A path leading to a JPEG file. This default image is needed for when the camera cannot provide frames.|
 |updateKey|no|string|For updating by [[https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update][API]].|
 |streamDir|no|string|default is *streams* in the Shinobi directory. Leave it undefined or *null* to use default. *Be careful in using HLS as Stream Type. This directory should be set as somewhere in RAM * |
 |videosDir|no|string|default is *videos* in the Shinobi directory. Leave it undefined or *null* to use default.|
