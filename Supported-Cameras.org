@@ -17,7 +17,7 @@
 |HLS|A method that records slices of video which are downloaded by the user via XHR requests. Please be advised that using this method may be detrimental to SSDs. Please point the *streamDir* to location located in your ram such as */dev/shm*.|
 
 ** Video Recording Formats
-If you are looking for a format that isn't here let me know and we can work on getting it added. Open a thread in the issues or find me on slack :)
+If you are looking for a format that isn't here let me know and we can work on getting it added. Open a thread in the issues or leave note in #suggestions on slack.
 
 |Type|Encoder|Description|
 |---+---+-----|
