@@ -10,6 +10,7 @@ Find videos about Shinobi on YouTube : https://www.youtube.com/user/MrMoea92
 # Requirements
 
 - Node.js 7.2.0 or higher
+ - check your version with `nodejs -v` or `node -v`
 - FFMPEG 2.8 or higher with libvpx and libx264.
  - libx265 is optional. Choosing not to install it simply means the options for it won't work.
 - Linux or MacOS base operating system capable of running the previously mentioned libraries and programs.
