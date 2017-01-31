@@ -80,4 +80,4 @@ This is because the frames coming in are being drawn to a canvas. Before it is d
 
 You may set the Stream resolution to 640x480 to address this and lowering the quality scale.
 
-With that being said there are two other streaming options are available. MJPEG and HLS. You can learn more about them in the Supported Cameras Page.
+With that being said there are two other streaming options are available. MJPEG and HLS. You can learn more about them on the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
