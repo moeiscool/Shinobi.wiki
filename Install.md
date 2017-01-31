@@ -7,6 +7,15 @@ Find videos about Shinobi on YouTube : https://www.youtube.com/user/MrMoea92
 - <a href="https://github.com/moeiscool/Shinobi/wiki/Install#ubuntu-1604--the-harder-way">Ubuntu 16.04 : The Harder Way</a>
 - <a href="https://github.com/moeiscool/Shinobi/wiki/Install#how-to-update">How to Update</a>
 
+# Requirements
+
+- Node.js 7.2.0 or higher
+- FFMPEG 2.8 or higher with libvpx and libx264.
+ - libx265 is optional. Choosing not to install it simply means the options for it won't work.
+- Linux or MacOS base operating system capable of running the previously mentioned libraries and programs.
+ - Virtual Machines use Linux.
+ - Currently Windows cannot natively run Shinobi. This is due to the choice of certain exec commands and not the JavaScript itself. You can adapt it for use on Windows but it will take one with a sharp mind and a bold heart.
+
 # Windows, Linux, Mac OS : Vagrant
 
 This sets up an Ubuntu 16.04 Virtual Machine running on `VirtualBox` and uses `Vagrant` to setup and configure everything in one command.
