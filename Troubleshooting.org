@@ -1,6 +1,6 @@
-For all errors please try the following before posting in the *Issues* or asking on *Slack*.
+For all errors please try the following before posting in the [[https://github.com/moeiscool/Shinobi/issues][Issues]] or asking on [[https://shinobicctv.herokuapp.com/][Slack]].
 - Read through the Shinobi Wiki
 - Searching the web.
  - Google, Lukol, anything.
-- Make sure you have installed all the requirements.
+- Make sure you have installed all the [[https://github.com/moeiscool/Shinobi/wiki/Install#requirements][Requirements]].
 - Review the Installation Process
