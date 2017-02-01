@@ -1,0 +1,6 @@
+For all errors please try the following before posting in the *Issues* or asking on *Slack*.
+- Read through the Shinobi Wiki
+- Searching the web.
+ - Google, Lukol, anything.
+- Make sure you have installed all the requirements.
+- Review the Installation Process
