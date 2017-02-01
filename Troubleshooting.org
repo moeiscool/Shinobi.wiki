@@ -7,3 +7,4 @@ For all errors please try the following before posting in the [[https://github.c
  - [[https://github.com/moeiscool/Shinobi/wiki/Install#requirements][Requirements]]
  - [[https://github.com/moeiscool/Shinobi/wiki/Configuration][Configuration]]
 - Review the Installation Process
+ - [[https://github.com/moeiscool/Shinobi/wiki/Install][Install]]
