@@ -1,3 +1,5 @@
+**Warning** : Shinobi is not for faint of heart. Currently it is still in heavy development. While the  large objective is to actually care about the software while writing it : this project started in November 2016, it should be expected to have bugs and the need for further refinement. If you are unable to understand the installation process please skip Shinobi and try Blue Iris.
+
 For all errors please try the following before posting in the [[https://github.com/moeiscool/Shinobi/issues][Issues]] or asking on [[https://shinobicctv.herokuapp.com/][Slack]].
 - Read through the Shinobi Wiki
  - [[https://github.com/moeiscool/Shinobi/wiki/FAQ][Frequently Asked Questions]]
