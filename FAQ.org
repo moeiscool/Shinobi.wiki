@@ -84,7 +84,7 @@ With that being said there are two other streaming options are available. MJPEG 
 
 ** I keep getting "undefined function" errors, why?
 
-Your version of Node.js is too old. You must have `7.2.0(+)`.
+Your version of Node.js is too old. You must have *7.2.0(+)*.
 
 ```
 sudo npm cache clean -f
