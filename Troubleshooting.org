@@ -14,4 +14,5 @@ The following are required when posting in the issues.
 - Must be about Shinobi, not Node.js or a library used by Shinobi
 - Include a snippet of any errors you are describing.
  - If logs are not available, providing some screenshots may be helpful.
-- Must be about a bug. Suggestions must be posted on Slack in the #suggestions channel.
+- Must be about a bug.
+ - Suggestions must be posted on Slack in the #suggestions channel.
