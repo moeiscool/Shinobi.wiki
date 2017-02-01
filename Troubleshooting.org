@@ -4,5 +4,6 @@ For all errors please try the following before posting in the [[https://github.c
 - Searching the web.
  - Google, Lukol, anything.
 - Make sure you have installed all the [[https://github.com/moeiscool/Shinobi/wiki/Install#requirements][Requirements]].
+ - [[https://github.com/moeiscool/Shinobi/wiki/Install#requirements][Requirements]]
  - [[https://github.com/moeiscool/Shinobi/wiki/Configuration][Configuration]]
 - Review the Installation Process
