@@ -13,7 +13,7 @@ For all errors please try the following before posting in the [[https://github.c
 - Review the Installation Process
  - [[https://github.com/moeiscool/Shinobi/wiki/Install][Install]]
 
-# Posting in the Issues
+** Posting in the Issues
 The following are required when posting in the issues.
 - Must be about Shinobi, not Node.js or a library used by Shinobi
 - Include a snippet of any errors you are describing.
