@@ -20,3 +20,7 @@ The following are required when posting in the issues.
  - If logs are not available, providing some screenshots may be helpful.
 - Must be about a bug.
  - Suggestions must be posted on Slack in the #suggestions channel.
+
+** The Most common Issue
+- *TypeError: undefined is not a function*.
+ - Update to Node.js 7.2.0 or higher.
