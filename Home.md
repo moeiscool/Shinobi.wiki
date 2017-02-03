@@ -28,6 +28,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - **MJPEG streams are beyond unusable in modern applications.**
     - Essentially with MJPEG you are opening a new stream everytime you create an image with an MJPEG url. Even if you remove this element it will continue to eat resources from the server and client. Only way to deal with it currently is through an `iframe` or `popup`. Neither of which should be considered acceptable.
     - Shinobi addresses this with `WebSocket` streams. As frames are captured by FFMPEG they are base64 encoded and sent to the client.
+    - As of January 2017 : Shinobi can output to HLS and MJPEG also.
     
 - **JPEG Storage is just a terrible idea.**
     - Saving each frame as a separate file in JPEG format can have a seriously detrmental effect on storage space and the hardware itself. Hardware is more likely to fail under the stress of continuously saving frames to storage.
