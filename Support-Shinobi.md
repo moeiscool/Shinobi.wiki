@@ -1,6 +1,6 @@
 $5 from each person that visits the github page would be enough. Currently all hours spent on Shinobi are entirely voluntary. There is no income from sharing this program with you, so all support means a great deal.
 
-**Just a side note:** Paypal is the best way to donate : **paypal@m03.ca** :)
+### Just a side note:** Paypal is the best way to donate : **paypal@m03.ca** :)
 
 **Bitcoin Address :** 1HtjAgbN9iEBfR4xqzwtJZmDUGcTkqoAPF
 
