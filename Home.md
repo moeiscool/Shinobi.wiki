@@ -44,8 +44,6 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
 
-**These are just some reasons why Shinobi had to be born.** I couldn't wait any longer and the thought of donating to a team that ignores 4(+) year old issues seemed like a fools bet.
-
 "*Sounds like a lot of complaining? Yah, I know. So I went and did something about it.*"
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
