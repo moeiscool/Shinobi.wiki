@@ -2,11 +2,17 @@
 ### We will use `shinobi-opencv.js`, a node.js plugin, for the example.
 1. Locate the plugin and install its required dependencies.
  - In this case it is `OpenCV 2.4.9` and the npm called `opencv`.
-2. OpenCV 2.4.9 will be installed with `install_opencv_2.4.sh`
-   - Run `chmod +x install_opencv_2.4.sh` to make executable.
+2. OpenCV 2.4.9 will be installed with `install_opencv_2.4.sh`. Run the following to make it executable.
+```
+chmod +x install_opencv_2.4.sh
+```
 3. `sudo npm install opencv` as regular user to install the node.js npm for opencv.
-4. Run the plugin after `camera.js` is running.
- - `pm2 start plugins/opencv/shinobi-opencv.js`
+4. Run the plugin from Shinobi directroy after `camera.js` is running.
+
+```
+pm2 start plugins/opencv/shinobi-opencv.js
+```
+
 5. You should see `OpenCV Connected` inside the orange Detector box. More options should also have appeared.
 
 # Contributing a Plugin 
