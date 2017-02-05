@@ -6,9 +6,11 @@
 ```
 chmod +x install_opencv_2.4.sh
 ```
-3. `sudo npm install opencv` as regular user to install the node.js npm for opencv.
+3. As regular user run the following to install the node.js npm for opencv.
+```
+sudo npm install opencv
+```
 4. Run the plugin from Shinobi directroy after `camera.js` is running.
-
 ```
 pm2 start plugins/opencv/shinobi-opencv.js
 ```
