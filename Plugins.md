@@ -10,7 +10,7 @@
 5. You should see `OpenCV Connected` inside the orange Detector box. More options should also have appeared.
 
 # Contributing a Plugin 
-### Plugin must follow these rules for acceptance.
+### Criteria for a plugin
 - Shinobi must be able to run if the plugin is not present.
  - Exceptions will only be made if the plugin is better off as a feature in which case it shouldn't be classified as a plugin.
 - Required dependencies must have an installation process included
