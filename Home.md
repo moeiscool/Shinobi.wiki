@@ -6,7 +6,7 @@ Open Source means it is open for editing to your liking... and the way its being
 # What is the aim of Shinobi
 **So far in Free Open Source CCTV there is no reliable solution**. Shinobi aims to fill that void.
 
-Shinobi can be used as a Baby Monitor, Construction Site Watchdog, Store Camera DVR, and much more. I suppose the simplest way of saying it is *As Magento is to eCommerce, Shinobi is to CCTV.*
+Shinobi can be used as a Baby Monitor, Construction Site Montage viewer, Store Camera DVR, and much more. I suppose the simplest way of saying it is *As Magento is to eCommerce, Shinobi is to CCTV.*
 
 **A Quick Look at Shinobi <a href="https://www.youtube.com/watch?v=Z2hr5E8w8Q8">YouTube</a>**
 
