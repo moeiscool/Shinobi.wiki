@@ -13,4 +13,4 @@ If your changes include additional libraries, you must make changes to installat
 
 **Don't have code to contribute?**
 
-<p>Don't worry it'll come to you. In the mean time check out some ways you can <a href="https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi">Support Shinobi</a>.</p>
+<p>Don't worry it'll come to you. In the mean time you can check out some ways to <a href="https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi">Support Shinobi</a>.</p>
