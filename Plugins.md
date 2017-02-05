@@ -14,6 +14,7 @@
 1. Locate the plugin and install its required dependencies.
  - In this case it is `OpenCV 2.4.9` and the npm called `opencv`.
  - OpenCV 2.4.9 can be installed with `install_opencv_2.4.sh`
+  - Run `chmod +x install_opencv_2.4.sh` to make executable.
  - `sudo npm install opencv` as regular user to install the node.js npm for opencv.
 2. Run the plugin after `camera.js` is running.
  - `pm2 start plugins/opencv/shinobi-opencv.js`
