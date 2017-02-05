@@ -19,6 +19,7 @@
  - OpenCV plugin can be reviewed as an <a href="https://github.com/moeiscool/Shinobi/blob/master/plugins/opencv/shinobi-opencv.js">example.</a>
 - Instructions must be provided for simple installation and usage.
 - Options for plugin must be hidden unless plugin is connected to `camera.js`.
+- Plugin cannot undermine the overall performance of Shinobi.
 
 # Why Socket.io for transport?
 - Well mainly because this allows for a plug and play feel.
