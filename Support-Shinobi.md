@@ -8,6 +8,7 @@ $5 from each person that visits the github page would be enough. Currently all h
  
 # Can't Donate $? That's alright.
 All these are donations in a way :)
+- Hit that star!
 - Spread the word!
 - Do bug reports in the <a href="https://github.com/moeiscool/Shinobi/issues">Issues</a>
 - Ask questions and make suggestions on Slack and Reddit
