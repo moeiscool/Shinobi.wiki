@@ -9,8 +9,7 @@ Well it's pretty rare that something someone suggests I don't think is a good id
 If your changes include additional libraries, you must make changes to installation processes to ensure that your changes work out of the box.
 
 **Learn about the different sets of code you can contribute:**
-
-<a href="https://github.com/moeiscool/Shinobi/wiki/Plugins#contributing-a-plugin">Contributing a Plugin</a>
+- <a href="https://github.com/moeiscool/Shinobi/wiki/Plugins#contributing-a-plugin">Contributing a Plugin</a>
 
 **Don't have code to contribute?**
 
