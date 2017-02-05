@@ -20,7 +20,7 @@
 - Instructions must be provided for simple installation and usage.
 - Options for plugin must be hidden unless plugin is connected to `camera.js`.
 - Plugin cannot undermine the overall performance of Shinobi.
-- Reviewed and accepted by peers in the <a href="https://shinobicctv.herokuapp.com/">Slack</a> channel.
+- Reviewed and accepted by peers in the <a href="https://shinobicctv.herokuapp.com/">Slack</a> community chat.
 
 # Why Socket.io for transport?
 - Well mainly because this allows for a plug and play feel.
