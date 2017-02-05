@@ -1,14 +1,3 @@
-# Contributing a Plugin 
-### Plugin must follow these rules for acceptance.
-- Shinobi must be able to run if the plugin is not present.
- - Exceptions will only be made if the plugin is better off as a feature.
-- Required dependencies must have an installation process included
-- Plugin must be a separate process (a daemon)
-- Plugin interfaces with `camera.js` through `socket.io-client`.
- - OpenCV plugin can be reviewed as an <a href="https://github.com/moeiscool/Shinobi/blob/master/plugins/opencv/shinobi-opencv.js">example.</a>
-- Instructions must be provided for simple installation and usage.
-- Options for plugin must be hidden unless plugin is connected to `camera.js`.
-
 # Using a Plugin
 ### We will use `shinobi-opencv.js`, a node.js plugin, for the example.
 1. Locate the plugin and install its required dependencies.
@@ -19,6 +8,17 @@
 4. Run the plugin after `camera.js` is running.
  - `pm2 start plugins/opencv/shinobi-opencv.js`
 5. You should see `OpenCV Connected` inside the orange Detector box. More options should also have appeared.
+
+# Contributing a Plugin 
+### Plugin must follow these rules for acceptance.
+- Shinobi must be able to run if the plugin is not present.
+ - Exceptions will only be made if the plugin is better off as a feature.
+- Required dependencies must have an installation process included
+- Plugin must be a separate process (a daemon)
+- Plugin interfaces with `camera.js` through `socket.io-client`.
+ - OpenCV plugin can be reviewed as an <a href="https://github.com/moeiscool/Shinobi/blob/master/plugins/opencv/shinobi-opencv.js">example.</a>
+- Instructions must be provided for simple installation and usage.
+- Options for plugin must be hidden unless plugin is connected to `camera.js`.
 
 # Why Socket.io for transport?
 - Well mainly because this allows for a plug and play feel.
