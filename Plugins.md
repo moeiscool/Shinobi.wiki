@@ -12,7 +12,7 @@
 # Contributing a Plugin 
 ### Plugin must follow these rules for acceptance.
 - Shinobi must be able to run if the plugin is not present.
- - Exceptions will only be made if the plugin is better off as a feature in which case it shouldn't classified as a plugin.
+ - Exceptions will only be made if the plugin is better off as a feature in which case it shouldn't be classified as a plugin.
 - Required dependencies must have an installation process included
 - Plugin must be a separate process (a daemon)
 - Plugin interfaces with `camera.js` through `socket.io-client`.
