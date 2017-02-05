@@ -18,7 +18,7 @@ sudo npm install opencv
 pm2 start plugins/opencv/shinobi-opencv.js
  ```
 
-5. You should see `OpenCV Connected` inside the orange Detector box. More options should also have appeared.
+5. In the **Edit or Add Monitor** window you should see `OpenCV Connected` inside the orange box labelled **Detector**. More options should also have appeared.
 
 # Contributing a Plugin 
 ### Criteria for a plugin
