@@ -1,0 +1,1 @@
+If you would like to make a request or suggestion for a feature or plugin please head on over to <a href="https://shinobicctv.herokuapp.com/">Slack</a> and find moeiscool.
