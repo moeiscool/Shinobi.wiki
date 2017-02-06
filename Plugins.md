@@ -7,7 +7,7 @@
  ```
 chmod +x install_opencv_2.4.sh
  ```
-3. As regular user run the following to install the node.js npm for opencv.
+3. Go back to main Shinobi directory. As regular user run the following to install the node.js npm for opencv.
 
  ```
 sudo npm install opencv
