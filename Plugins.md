@@ -8,10 +8,12 @@
 chmod +x install_opencv_2.4.sh
  ```
 3. Copy the plugin configuration file.
+
  ```
 cp conf.sample.json conf.json
  ```
 4. Edit the configuration file. `host` should be localhost if it is on the same server. `port` is the chosen port for Shinobi.
+
  ```
 nano conf.json
  ```
