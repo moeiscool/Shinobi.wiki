@@ -17,7 +17,7 @@ cp conf.sample.json conf.json
  ```
 nano conf.json
  ```
-3. **Go back to main Shinobi directory.** As regular user run the following to install the node.js npm for opencv.
+3. **Go back to main Shinobi directory.** As regular user run the following to install the npm for opencv.
 
  ```
 sudo npm install opencv
