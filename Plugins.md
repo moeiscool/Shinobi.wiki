@@ -1,11 +1,19 @@
 # Using a Plugin
 ### We will use `shinobi-opencv.js`, a node.js plugin, for the example.
-1. Locate the plugin and install its required dependencies.
+1. Locate the plugin and install it's required dependencies.
  - In this case it is `OpenCV 2.4.9` and the npm called `opencv`.
 2. OpenCV 2.4.9 will be installed with `install_opencv_2.4.sh`. Run the following to make it executable.
 
  ```
 chmod +x install_opencv_2.4.sh
+ ```
+3. Copy the plugin configuration file.
+ ```
+cp conf.sample.json conf.json
+ ```
+4. Edit the configuration file. `host` should be localhost if it is on the same server. `port` is the chosen port for Shinobi.
+ ```
+nano conf.json
  ```
 3. **Go back to main Shinobi directory.** As regular user run the following to install the node.js npm for opencv.
 
