@@ -46,7 +46,17 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
 
-"*Still not convinced?*" Here are <a href="https://www.cvedetails.com/vulnerability-list/vendor_id-8048/product_id-13938/Zoneminder-Zoneminder.html">some vulnerabilities</a> that include attackers being able to view the entire web file system.
+"*Still not convinced?*" Here are <a href="https://www.cvedetails.com/vulnerability-list/vendor_id-8048/product_id-13938/Zoneminder-Zoneminder.html">some vulnerabilities</a> that include attackers being able to view the entire web file system. The bug is fixed, the real issue is how long it took to fix it. Imagine how many people they just let download a defective piece of software? Here is a timeline from <a href="https://www.foxmole.com/advisories/foxmole-2016-07-05.txt">one bug</a>.
+
+```
+2016-07-05  Issue discovered
+2016-11-22  Vendor contacted, no response
+2016-12-16  Vendor contacted again, still no response
+2017-01-17  Vendor contacted --> working on a patch
+2017-01-22  Vendor contacted, asked for an update and
+            declare advisory release to 2017-02-02 --> no response
+2017-02-02  Advisory Release
+```
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
