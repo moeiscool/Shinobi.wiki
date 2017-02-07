@@ -10,3 +10,5 @@ Thank You from Moe Alam.
 |@mrproper|
 
 If your name has appeared here and you don't want it to be then please send me a message and I'll remove it asap.
+
+ZoneMinder. You get a special place in my, Moe's, heart. With you I learned PHP and JavaScript. You were the reason I opened documentation on programming languages for many years. As much as there are critical statements about zoneminder, there is also praise. For without you there may be no Shinobi.
