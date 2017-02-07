@@ -58,6 +58,8 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 2017-02-02  Advisory Release
 ```
 
+ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
+
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Install">How to Install and Run</a>
