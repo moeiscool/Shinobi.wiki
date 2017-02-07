@@ -46,7 +46,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
 
-"*Sounds like a lot of complaining? Yah, I know. So I went and did something about it.*"
+"*Still not convinced?*" Here are <a href="https://www.cvedetails.com/vulnerability-list/vendor_id-8048/product_id-13938/Zoneminder-Zoneminder.html">some vulnerabilities</a> that include attackers being able to view the entire web file system.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
