@@ -54,7 +54,7 @@ State of the art (sometimes cutting edge) refers to the highest level of general
 
 ZoneMinder fails to meet minimum standards, as pointed out above. Not only fails to meet standards but does not have many features that Shinobi does. **So wouldn't that be false advertising?**
 
-Shinobi will never make untrue claims just for PR. Shinobi is not a used car salesman.
+*If you can't trust someone at their word, what can you trust?*
 
 ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
 
