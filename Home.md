@@ -48,6 +48,8 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 
 ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
 
+but in all honesty ZoneMinder with you I learned PHP and JavaScript. You were a major reason why I opened documentation on programming languages for many years. As much as there are critical statements about zoneminder, there is praise that can't be found in words. For without you there may be no Shinobi.
+
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Install">How to Install and Run</a>
