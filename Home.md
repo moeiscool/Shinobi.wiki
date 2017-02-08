@@ -56,7 +56,9 @@ State of the art (sometimes cutting edge) refers to the highest level of general
  - Delete all my posts and ban me from their forums in the name of spamming, then spam my forums.
 
 Looks like ZM devs follow Rule of Acquisition #239 pretty well.
-"*Never be afraid to mislabel a product.*"
+```
+Never be afraid to mislabel a product.
+```
 
 ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
 
