@@ -14,7 +14,7 @@ All these are donations in a way :)
 - Ask questions and make suggestions on Slack and Reddit
 - Checking out <a href="https://unmetered.online">UNMETERED</a>
 - Going to <a href="https://moeiscool.github.com/Shinobi/"><img src="https://github.com/moeiscool/Shinobi/blob/master/web/libs/img/icon/favicon-16x16.png?raw=true"></a> https://moeiscool.github.com/Shinobi/ with your **AdBlocker Off** will be tremendously helpful and it would take less time than actually going through a donation engine :D
-- Watching, Comment, and Subscribing the <a href="https://www.youtube.com/user/MrMoea92">YouTube</a> videos will help too :D
+- Watching, Comment, and Subscribing to the <a href="https://www.youtube.com/user/MrMoea92">YouTube</a> videos will help too :D
 
 *Thanks for stopping by!*
 
