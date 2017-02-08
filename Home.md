@@ -53,7 +53,7 @@ State of the art (sometimes cutting edge) refers to the highest level of general
  ```
  - One or more developers like to go off topic in their own issue threads simply to belittle me, not even mention Shinobi... I wonder why? jealousy?
  - Delete all my posts and ban me from their forums in the name of spamming, then spam my forums... but before they deleted my posts they would reply with something disparaging simply so that other users would see it first, not to reply to me.
- - Lose their top when i talk to the people they have ignored for over a month on their forums.
+ - Lose their top when I talk to the people they have ignored for over a month on their forums, at that point getting an alternative is better than nothing.
 
 ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
 
