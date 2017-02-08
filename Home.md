@@ -53,7 +53,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 State of the art (sometimes cutting edge) refers to the highest level of general development, as of a device, technique, or scientific field achieved at a particular time.
  ```
  - One or more developers like to go off topic in their own issue threads simply to belittle me, not even mention Shinobi... I wonder why? jealousy?
- - Delete all my posts and ban me from their forums in the name of spamming, then spam my forums... but before they deleted my posts they would reply with something disparaging simply so that other users would see it.
+ - Delete all my posts and ban me from their forums in the name of spamming, then spam my forums... but before they deleted my posts they would reply with something disparaging simply so that other users would see it first, not to reply to me.
 
 **ZoneMinder.com should say State-of-the-art in 2003**. This would at least make the statement true.
 
