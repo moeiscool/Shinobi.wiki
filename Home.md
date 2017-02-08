@@ -46,13 +46,14 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
 
-"*Still not convinced?*" ZoneMinder makes the claim of being *State-of-the-art*
+- **Unacceptable Behaviour**
+ - ZoneMinder makes the claim of being *State-of-the-art* but fails to meet minimum standards, as pointed out above. Not only fails to meet standards but does not have many features that Shinobi does. **So wouldn't that be false advertising?**
 
-```
+ ```
 State of the art (sometimes cutting edge) refers to the highest level of general development, as of a device, technique, or scientific field achieved at a particular time.
-```
-
-ZoneMinder fails to meet minimum standards, as pointed out above. Not only fails to meet standards but does not have many features that Shinobi does. **So wouldn't that be false advertising?**
+ ```
+ - One or more developers like to go off topic in their own issue threads simply to belittle Shinobi and me.
+ - Delete all my posts and ban me from their forums in the name of spamming, then spam my forums.
 
 *If you can't trust someone at their word, what can you trust?*
 
