@@ -46,7 +46,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
 
-- **Unacceptable Behaviour**
+- **Unacceptable Developer Behaviour**
  - ZoneMinder makes the claim of being *State-of-the-art* but fails to meet minimum standards, as pointed out above. Not only fails to meet standards but does not have many features that Shinobi does. **So wouldn't that be false advertising?**
 
  ```
