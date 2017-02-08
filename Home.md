@@ -52,7 +52,7 @@ ZoneMinder was the first choice but it proved unstable. A few reasons are mentio
  ```
 State of the art (sometimes cutting edge) refers to the highest level of general development, as of a device, technique, or scientific field achieved at a particular time.
  ```
- - One or more developers like to go off topic in their own issue threads simply to belittle Shinobi and me.
+ - One or more developers like to go off topic in their own issue threads simply to belittle me, not even mention Shinobi... I wonder why?
  - Delete all my posts and ban me from their forums in the name of spamming, then spam my forums.
 
 *If you can't trust someone at their word, what can you trust?*
