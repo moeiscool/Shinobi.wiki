@@ -47,7 +47,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
- - For every camera Zoneminder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers. Just imagine how much CPU power you are saving.**
+ - For every camera Zoneminder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers. If electricity costs money then it literally costs less to use Shinobi**
 
 ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
 
