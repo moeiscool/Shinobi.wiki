@@ -51,6 +51,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 - **Abusive Developers**
  - There is one developer who continuously likes to get in arguments or make fun of people. Whether they are users of their platform or just me in general. It is childish behaviour coming from someone older than me. He knows who he is.
+ - When he can't figure out an issue he says he has a "$dayjob", yes for some reason he puts a dollar sign in front of it. Is this him implying he is better than us?.. because everyone has things to do during the day. ZoneMinder and Shinobi aren't that special. Even I'm not that diluted.
  - He also has a nasty habit of not telling the truth. Lying is probably one of the things that makes me second guess someone more than anything.
  - Letting him behave this way makes the other developers just as bad (Some have told me they don't condone how he thinks so this doesn't include them). They are responsible for the actions of their team members because their actions are a reflection on them. If they don't like his actions then get rid of him, but since they haven't they accept what he is doing. It's the same when a dog owner lets his dog do what ever it wants. Not acceptable.
 
