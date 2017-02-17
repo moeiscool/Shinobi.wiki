@@ -49,6 +49,10 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
  - For every camera Zoneminder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers. If electricity has a cost then it literally costs less to use Shinobi**
 
+- **Abusive Developers**
+ - There is one developer who continuously likes to get in arguments or make fun of people. Whether they are users of their platform or just me in general. It is childish behaviour coming from someone older than me. He knows who he is.
+ - Letting him behave this way makes the other developers just as bad. They are responsible for the actions of their team members because their actions are a reflection on them. If they don't like his actions then get rid of him, but since they haven't they accept what he is doing. It's the same when a dog owner lets his dog do what ever it wants. Not acceptable.
+
 ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
