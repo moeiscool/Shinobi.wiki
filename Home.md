@@ -55,7 +55,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
  - He also has a nasty habit of not telling the truth. Lying is probably one of the things that makes me second guess someone more than anything.
  - Letting him behave this way makes the other developers just as bad (Some have told me they don't condone how he thinks so this doesn't include them). They are responsible for the actions of their team members because their actions are a reflection on them. If they don't like his actions then get rid of him, but since they haven't they accept what he is doing. It's the same when a dog owner lets his dog do what ever it wants. Not acceptable.
 
-ZoneMinder is just one reminder of why there needed to be a reboot for free open source CCTV.
+ZoneMinder and one of it's devs is just one reminder of why there needed to be a reboot for free open source CCTV.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
