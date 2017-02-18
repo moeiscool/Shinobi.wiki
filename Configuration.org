@@ -36,6 +36,10 @@ Anyway! on to what's really important. What's in the file itself. This is the co
 |db.password |yes|string|The password. Default is /no password./ |
 |db.database |yes|string|The database name. Default is *ccio*. |
 |db.port |yes|int|The port number for Shinobi. Default is *3306*. |
+|cron|no|object|The object that contains some options for *cron.js* |
+|cron.deleteOld|no|boolean|cron will delete videos older than *Max Number of Days* per account. Default is *true*.|
+|cron.deleteNoVideo|no|boolean|cron will delete SQL rows that it thinks have no video files. Default is *true*.|
+|cron.deleteOverMax|no|boolean|cron will delete files that are over the set maximum storage per account. Default is *true*.|
 
 * Changing Default Login
 
