@@ -74,14 +74,6 @@ Please check your *conf.json*. The timezone may be incorrect. Option *utcOffset*
 
 There is *conf.sample.json* rename it to *conf.json*.
 
-** I see a partial image with Base64 as Stream Type, why?
-
-This is because the frames coming in are being drawn to a canvas. Before it is done drawing a new frame has been ordered to draw. Thus cancelling the previous draw order. In essence you are getting frames faster than you can load them. So you are getting the whole picture your device is simply not able to display them quick enough.
-
-You may set the Stream resolution to 640x480 to address this and lowering the quality scale.
-
-With that being said there are two other streaming options are available. MJPEG and HLS. You can learn more about them on the [[https://github.com/moeiscool/Shinobi/wiki/Supported-Cameras][Supported Cameras]] page.
-
 ** I keep getting "undefined function" errors, why?
 
 Your version of Node.js is too old. You must have *7.2.0(+)*. Upgrade to the latest with the following commands.
