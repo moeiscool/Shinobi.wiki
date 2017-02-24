@@ -167,14 +167,14 @@ If you have these already on your system you can skip this step.
 6. Make INSTALL.sh an executable file.
 
     ```
-    chmod +x INSTALL.sh
+    chmod +x INSTALL/ubuntu.sh
     ```
     
 7. Execute `INSTALL.sh`. Run :
  - This installs `libav-tools`, `nodejs`, `npm`, `pm2`, and `mysql-server`
 
     ```
-    ./INSTALL.sh
+    ubuntu/INSTALL.sh
     ```
     
 8. Packages will be installed. MySQL will ask to create a password on first installation.
