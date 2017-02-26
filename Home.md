@@ -58,7 +58,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > After a few years of serious effort I realised zoneminder was not worth the level of attention I was giving it, mainly because the zm devs weren't even putting in half the amount of effort I was. I was starting to see that if 4 people couldn't amount to the actions of 1 person then ZM was a dying platform. Issues getting ignored for more than 2 years should have been the hint when I first started.
 
-> In a nutshell I had to lower my standards if I wanted to work on ZM. I find it unacceptable not to do my best. If I wanted to do my best I would have to leave zoneminder or convince the other guys to put in more time and effort for nothing more, I chose the former.
+> If I wanted to do my best I would have to leave zoneminder or convince the other guys to put in more time and effort for nothing more, I chose the former.
 
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
