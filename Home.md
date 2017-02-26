@@ -54,7 +54,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > Well, you can be sure that I didn't always think so poorly of zoneminder. Honestly it was thought of highly in my life. It had credibility in my mind before I even used it. ZoneMinder, the name alone had power. Such high praise from the internet and my own brother.
 
-> As much as ZoneMinder was godly among CCTV applications. It only had this praise because no other solutions existed. If they did they were worse than zoneminder. At first I tried to fix the issues zoneminder was having by myself as I was using the `video` branch which was not updated with the rest of zoneminder, I needed mp4 recording... and a part of me thought they would get that in "soon". I was mistaken. 4 years later and they still don't know how to get it going.
+> As much as ZoneMinder was godly among CCTV applications. It only had this praise because no other solutions existed. If they did they were worse than zoneminder. At first I tried to fix the issues zoneminder was having by myself as I was using the `video` branch which was not updated with the rest of zoneminder, I needed mp4 recording... and a part of me thought they would get that in "soon". I was mistaken.
 
 > After a few years of serious effort I realised zoneminder was not worth the level of attention I was giving it, mainly because the zm devs weren't even putting in half the amount of effort I was. I was starting to see that if 4 people couldn't amount to the actions of 1 person then ZM was a dying platform. Issues getting ignored for more than 2 years should have been the hint when I first started.
 
