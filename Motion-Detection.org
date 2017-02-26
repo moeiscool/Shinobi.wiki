@@ -10,4 +10,4 @@ To use a *Plugin* please refer to the [[https://github.com/moeiscool/Shinobi/wik
 
 ** Why aren't these just integrated?
 
-Not everyone uses motion detection or object tracking and the libraries required can be bothersome to install based on the OS. For example if I make shinobi-opencv.js a feature then everyone will be required to install OpenCV 2.4 just to use basic features in Shinobi. This also allows us to swap the plugin with a custom one or run it on another machine entirely. Sharing the work between multiple machines can be a great way to optimize performance.
+Not everyone uses motion detection or object tracking and the libraries required can be bothersome to install, based on the OS. For example if I make shinobi-opencv.js a feature then everyone will be required to install OpenCV 2.4 just to use basic features in Shinobi. This also allows us to swap the plugin with a custom one or run it on another machine entirely. Sharing the work between multiple machines can be a great way to optimize performance.
