@@ -5,7 +5,7 @@ To use a *Plugin* please refer to the [[https://github.com/moeiscool/Shinobi/wik
 |Name|Type|Description|Warnings|
 |stemkoski Motion Detector|Node.js, *shinobi-stemkoski.js* |This is a method for reading differences in frames with the [[https://github.com/Automattic/node-canvas][node-canvas]]. The method was made by *@stemkoski* on github, hence the name. |Region Detector does not seem to work correctly. Full frame detection works.|
 |OpenCV Object Tracker|Node.js, *shinobi-opencv.js* |This is an object tracker interfaced through a Node.js wrapper.|Frame input is limited to 1 fps or you will get Segmentation errors causing the plugin to crash.|
-|OpenCV Object Tracker|Python, *shinobi-opencv.py* |An attempt at copying the the node.js version. | *Currently does not work. Process will not stay alive for requests.* |
+|OpenCV Object Tracker|Python, *shinobi-opencv.py* |An attempt at copying the node.js version. | *Currently does not work. Process will not stay alive for requests.* |
 |CCV.js Object Tracker|Node.js, *shinobi-ccv.js* |Currently only a face detector. The current cascade can be replaced.|Uses a lot of CPU power, like a lot.|
 
 ** Why aren't these just integrated?
