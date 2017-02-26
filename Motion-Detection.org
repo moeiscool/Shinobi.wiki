@@ -8,6 +8,6 @@ To use a *Plugin* please refer to the [[https://github.com/moeiscool/Shinobi/wik
 |OpenCV Object Tracker|Python, *shinobi-opencv.py* |An attempt at copying the the node.js version by moeiscool. | *Currently does not work. Process will not stay alive for requests.* |
 |CCV.js Object Tracker|Node.js, *shinobi-ccv.js* |Currently only a face detector. The current cascade can be replaced.|Uses a lot of CPU power, like a lot.|
 
-# Why aren't these just integrated?
+** Why aren't these just integrated?
 
 Not everyone uses motion detection and the libraries required can be bothersome to install based on the OS. For example if I make shinobi-opencv.js a feature then people will be required to install OpenCV 2.4 just to use basic features in Shinobi.
