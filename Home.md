@@ -60,7 +60,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > If I wanted to stay on zoneminder I would have to work slower or convince the core members to at least amount to the efforts of one person. I could donate to give them incentive, but what stops them from being the way they are now? If anything more handouts are just going to make them even lazier than they are now.
 
-> Think of it this way, if the ZoneMinder devs were really putting in an effort : wouldn't it look and perform better than Shinobi in every way? Especially if Shinobi is only 3 months old while ZM is 12+ years old. I did start this application alone after all and they are a team of many. So what are they actually doing? Living their own lives? Then why claim to be working on zoneminder?
+> Think of it this way, if the ZoneMinder devs were really putting in an effort : wouldn't it look and perform better than Shinobi in every way? Especially if Shinobi is only 3 months old while ZM is 12+ years old. I did start this application alone after all and they are a team of many. So what are they actually doing?
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
