@@ -26,7 +26,7 @@ This sets up an Ubuntu 16.04 Virtual Machine running on `VirtualBox` and uses `V
 
 2. Download the repo via GIT
 ```
-git clone https://github.com/moeiscool/shinobi
+git clone https://github.com/moeiscool/shinobi Shinobi
 ```
 
 3. Download and Install Vagrant
