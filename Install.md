@@ -26,7 +26,7 @@ This sets up an Ubuntu 16.04 Virtual Machine running on `VirtualBox` and uses `V
 
 2. Download the repo via GIT
 ```
-git clone htttps://github.com/moeiscool/shinobi
+git clone https://github.com/moeiscool/shinobi
 ```
 
 3. Download and Install Vagrant
@@ -89,7 +89,7 @@ If you have these already on your system you can skip this step.
 4. Download the repo via GIT
 
     ```
-    git clone htttps://github.com/moeiscool/shinobi
+    git clone https://github.com/moeiscool/shinobi
     ```
 
 5. Import the `sql/framework.sql` SQL file, it will create a database called `ccio`
