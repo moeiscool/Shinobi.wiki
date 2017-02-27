@@ -58,7 +58,9 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> If I wanted to do my best I would have to leave zoneminder or convince the other guys to put in more time and effort for nothing more, I chose the former.
+> If I wanted to stay on zoneminder I would have to lower work slower or convince the core members to at least amount to the efforts of one person. I could donate to give them incentive, but what stops them from being the way they are now? If anything more handouts are just going to make them even lazier.
+
+> I was forced to start my own platform. ZoneMinder didn't give me much of a choice.
 
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
