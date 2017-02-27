@@ -89,7 +89,7 @@ If you have these already on your system you can skip this step.
 4. Download the repo via GIT
 
     ```
-    git clone https://github.com/moeiscool/shinobi
+    git clone https://github.com/moeiscool/shinobi Shinobi && cd Shinobi
     ```
 
 5. Import the `sql/framework.sql` SQL file, it will create a database called `ccio`
