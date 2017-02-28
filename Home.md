@@ -68,7 +68,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 > Think of it this way, if the ZoneMinder devs were really putting in an effort : Realistically, Shinobi wouldn't exist.
 But let's pretend they all worked very hard : their efforts seem more than futile compared against the efforts of one man.
 
-> This is no competition. Mainly because there is none.
+> This is no competition. Mainly because there is none. If you surpassed more than half a decades worth of development from at least 3 people in 2 months wouldn't that make you a little arrogant?
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
