@@ -56,6 +56,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
  - No ability to restream
  - Cannot create videos from Websocket, mainly because it has no websocket feature added.
   - Shinobi has this feature to use internet-enabled smartphones as dashcams.
+ - Devs insulting users when they don't understand how to fix their issue.
 
 > *What builds the arrogance to say such things?*
 
@@ -65,7 +66,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> The zm devs are essentially implying through their behaviour *"Don't like ZM? Let's see you do better"*. Rest in Peace ZoneMinder.
+> By them taking so long to address issues and still taking donations it implies *"Don't like ZM? Let's see you do better"*. Well. Sorry guys, your parade is over.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
