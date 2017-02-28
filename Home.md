@@ -65,7 +65,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> The zm devs are essentially implying through their behaviour *"Don't like ZM? Let's see you do better"*. So I did.
+> The zm devs are essentially implying through their behaviour *"Don't like ZM? Let's see you do better"*. This is no competition. Mainly because there is none. Rest in Peace ZoneMinder.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
