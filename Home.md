@@ -25,7 +25,9 @@ Shinobi can be used as a Baby Monitor, Construction Site Montage viewer, Store C
 
 # Why make this? Other solutions already exist.
 
-ZoneMinder was the first choice but it proved unstable. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
+I want to help people. I want to make a platform where the regular person could get their security system setup with ease. Where protecting one's assets isn't costly or painful. I needed something to start with and my brother suggested ZoneMinder... so I took the internet for more solutions.
+
+ZoneMinder was the primary choice but it proved unstable. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
 
 Before getting onto the list i want to say Thank You ZoneMinder. With you I learned PHP and JavaScript. You were a major reason why I opened documentation on programming languages for many years. As much as there are critical statements about zoneminder, there is praise that can't be found in words. For without you there may be no Shinobi.
 
@@ -66,7 +68,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> By them taking so long to address issues and still taking donations it implies *"Don't like ZM? Let's see you do better"*. In this realization is where my arrogance toward ZoneMinder was born.
+> By them taking so long to address issues and still taking donations it implies *"Don't like ZM? Let's see you do better"*. In my mind this is a level of arrogance that must be brought to it's knees.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
