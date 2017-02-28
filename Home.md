@@ -69,7 +69,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> By them taking so long to address issues and still taking donations it implies *"Don't like ZM? Let's see you do better"*. In my mind this is a level of arrogance that must be brought to it's knees.
+> By them taking so long to do decent updates, address issues, and still taking donations it implies *"Don't like ZM? Let's see you do better"*. In my mind this is a level of arrogance that must be brought to it's knees.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
