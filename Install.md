@@ -40,8 +40,8 @@ Run `vagrant up` from the terminal or command line
 <b>VIDEO TUTORIAL :</b> https://www.youtube.com/watch?v=kENOPPTA0Xg
 
 - You know what to do with this if you know what VirtualBox is.
-    - Shinobi-12-29-2016.ova
-    https://mega.nz/#!rkZQHQBT!9gTBRwUU5UGpOvtBUAMUUVAJhEaW5zrDMs8MgaN1JNo
+    - Shinobi.ova
+    https://mega.nz/#!j8xwFCiB!ppi2qvoMmRAwjjGBCHcwDSyvKD0ty0z_hew5CoxiMPU
         - `Username : shinobi`
         - `Password : night`
 
