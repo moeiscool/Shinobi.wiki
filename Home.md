@@ -65,9 +65,10 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> If I wanted to stay on zoneminder I would have to work slower or convince the core members to at least amount to the efforts of one person. I could donate to give them incentive, but what stops them from being the way they are now? If anything more handouts are just going to make them even lazier.
+> Think of it this way, if the ZoneMinder devs were really putting in an effort : Realistically, Shinobi wouldn't exist.
+But let's pretend they all worked very hard : their efforts seem more than futile compared against the efforts of one man.
 
-> Think of it this way, if the ZoneMinder devs were really putting in an effort : Realistically, Shinobi wouldn't exist. Let's pretend they all worked very hard : their efforts seem more than futile compared against the efforts of one man.
+> This is no competition. Mainly because there is none.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
