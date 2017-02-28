@@ -25,7 +25,7 @@ Shinobi can be used as a Baby Monitor, Construction Site Montage viewer, Store C
 
 # Why make this? Other solutions already exist.
 
-I want to help people. If a community is born from it, I welcome it but it is not my goal to make friends. I believe becoming friends is part of the result. I want to make a platform where the regular person could get their security system setup with ease. Where protecting one's assets isn't costly or painful. I needed something to start with and my brother suggested ZoneMinder... so I took the internet for more solutions.
+I want to help people. If a community is born from it, I welcome it but it is not my goal to make friends. I believe becoming friends is part of the result. I want to make a platform where the regular person could get their security system setup with ease. Where protecting one's assets isn't costly or painful. I needed something to start with and my brother suggested ZoneMinder... so I took to the internet for more answers.
 
 ZoneMinder was the primary choice but it proved unstable. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
 
