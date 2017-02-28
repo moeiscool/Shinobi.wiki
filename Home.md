@@ -49,18 +49,25 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
  - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
  - For every camera Zoneminder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers. If electricity has a cost then it literally costs less to use Shinobi**
 
+- **General Issues**
+ - ZoneMinder tends to crash a lot.
+ - The interface is horrible. More than 10 years already. The interface should look like a modern application. Changing the background to black isn't good enough.
+ - No Audio recording (seriously?)
+ - No ability to restream
+ - Cannot create videos from Websocket, mainly because it has no websocket feature added.
+  - Shinobi has this feature to use internet-enabled smartphones as dashcams.
 
 > *What builds the arrogance to say such things?*
 
 > Well, you can be sure that I didn't always think so poorly of zoneminder. Honestly it was thought of highly in my life. It had credibility in my mind before I even used it. ZoneMinder, the name alone had power. Such high praise from the internet and my own brother.
 
-> As much as ZoneMinder was godly among CCTV applications. It only had this praise because no other solutions existed. If they did they were a mere sliver in zoneminder's shadow. At first I tried to fix the issues zoneminder was having by myself as I was using the `video` branch which was not updated with the rest of zoneminder, I needed mp4 recording... and a part of me thought they would get that in "soon". I foolishly waited for them for 3+ years.
+> As much as ZoneMinder was godly among CCTV applications. It only had this praise because no other solutions existed. If they did they were a mere sliver in zoneminder's shadow. At first I tried to fix the issues zoneminder was having by myself as I was using the `video` branch which was not updated with the rest of zoneminder. I needed mp4 recording and a part of me thought they would get that in within a reasonable amount of time, I was wrong.
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> If I wanted to stay on zoneminder I would have to work slower or convince the core members to at least amount to the efforts of one person. I could donate to give them incentive, but what stops them from being the way they are now? If anything more handouts are just going to make them even lazier than they are now.
+> If I wanted to stay on zoneminder I would have to work slower or convince the core members to at least amount to the efforts of one person. I could donate to give them incentive, but what stops them from being the way they are now? If anything more handouts are just going to make them even lazier.
 
-> Think of it this way, if the ZoneMinder devs were really putting in an effort : wouldn't it look and perform better than Shinobi in every way?
+> Think of it this way, if the ZoneMinder devs were really putting in an effort : Realistically, Shinobi wouldn't exist. Let's pretend they all worked very hard : their efforts seem more than futile compared against the efforts of one man.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
