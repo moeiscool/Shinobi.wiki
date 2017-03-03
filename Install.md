@@ -1,6 +1,5 @@
 Find videos about Shinobi on YouTube : https://www.youtube.com/user/MrMoea92
 
-- <a href="https://github.com/moeiscool/Shinobi/wiki/Install#windows-linux-mac-os--vagrant">Windows, Linux, Mac OS : Vagrant</a>
 - <a href="https://github.com/moeiscool/Shinobi/wiki/Install#windows-linux-mac-os--plain-virtualbox">Windows, Linux, Mac OS : Plain VirtualBox</a>
 - <a href="https://github.com/moeiscool/Shinobi/wiki/Install#mac-os--native">Mac OS : Native</a>
 - <a href="https://github.com/moeiscool/Shinobi/wiki/Install#ubuntu-1604--the-easier-way">Ubuntu 16.04 : The Easier Way</a>
@@ -17,23 +16,6 @@ Find videos about Shinobi on YouTube : https://www.youtube.com/user/MrMoea92
 - Linux or MacOS base operating system capable of running the previously mentioned libraries and programs.
  - Virtual Machines use Linux.
  - Currently Windows cannot natively run Shinobi. This is due to the choice of certain exec commands and not the JavaScript itself. You can adapt it for use on Windows but it will take one with a sharp mind and a bold heart.
-
-# Windows, Linux, Mac OS : Vagrant
-
-This sets up an Ubuntu 16.04 Virtual Machine running on `VirtualBox` and uses `Vagrant` to setup and configure everything in one command.
-
-1. Open `Terminal`.
-
-2. Download the repo via GIT
-```
-git clone https://github.com/moeiscool/shinobi Shinobi
-```
-
-3. Download and Install Vagrant
-https://www.vagrantup.com/downloads.html
-
-4. Go to the `/Shinobi` directory which you created in Step 2
-Run `vagrant up` from the terminal or command line
 
 # Windows, Linux, Mac OS : Plain VirtualBox
 
