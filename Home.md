@@ -56,7 +56,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 - **General Issues**
  - ZoneMinder tends to crash a lot.
  - The interface is horrible. More than 10 years already. The interface should look like a modern application. Changing the background to black isn't good enough.
- - No Audio recording (seriously?)
+ - No Audio Recording
  - No ability to restream
  - Cannot create videos from Websocket, mainly because it has no websocket feature added.
    - Shinobi has this feature to use internet-enabled smartphones as dashcams.
