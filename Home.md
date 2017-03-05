@@ -60,8 +60,6 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
  - No ability to restream
  - Cannot create videos from Websocket, mainly because it has no websocket feature added.
    - Shinobi has this feature to use internet-enabled smartphones as dashcams.
- - Dev insulting users when they don't understand how to fix their issue.
-   - It's just one guy, He knows who he is. The other devs actually condemn this guy's behaviour.
 
 > *What builds the arrogance to say such things?*
 
