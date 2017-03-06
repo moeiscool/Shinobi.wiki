@@ -99,3 +99,11 @@ Set your *Analyzation Duration* in the *Input* Section to *1000*. Also by defaul
 ```
 -rtsp_transport tcp
 ```
+
+** After disconnect SSH my Shinobi instance stops working correctly.
+
+It seems that if you run PM2 as a regular user and disconnect from SSH it will not maintain this daemon. Please run as root if you would like to daemonize with PM2. Otherwise I suggest trying `forever` instead of PM2.
+
+```
+npm install forever -g
+```
