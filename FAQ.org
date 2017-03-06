@@ -91,3 +91,11 @@ Install the following libraries.
 ```
 sudo apt-get install libgif-dev
 ```
+
+** I see strange artifacts, smeering, streaking, melting, and maybe ice cream
+
+Set your *Analyzation Duration* in the *Input* Section to *1000*. Also by default FFMPEG tries UDP first. You can change this by using this flag in the *Custom* Section's *Input Flags* box.
+
+```
+-rtsp_transport tcp
+```
