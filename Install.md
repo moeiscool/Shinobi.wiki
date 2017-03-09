@@ -64,6 +64,9 @@ If you have these already on your system you can skip this step.
     
     ```
     brew install git nodejs npm mysql
+    sudo npm cache clean -f
+    sudo npm install -g n
+    sudo n stable
     ```
 
 3. Install the `ffmpeg` package via `brew`.
@@ -228,6 +231,9 @@ If you have these already on your system you can skip this step.
 
     ```
     apt-get install nodejs npm
+    sudo npm cache clean -f
+    sudo npm install -g n
+    sudo n stable
     ```
 3. Create a symlink to use nodejs.
     - pm2 needs this. If you don't plan on using pm2, then ignore this step.
