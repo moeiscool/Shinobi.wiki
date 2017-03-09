@@ -1,5 +1,5 @@
 # This page will not longer be updated.
-Please Refer to <a href="https://shinobi.video.docs/start">ShinobiDocs</a>
+# Please Refer to <a href="https://shinobi.video.docs/start">ShinobiDocs</a>
 
 Find videos about Shinobi on YouTube : https://www.youtube.com/user/MrMoea92
 
