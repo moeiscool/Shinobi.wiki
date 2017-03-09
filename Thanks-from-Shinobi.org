@@ -6,7 +6,7 @@ Thank You from Moe Alam.
 
 |@knackrack615|Opened the first community chat board for Shinobi. Helps maintain current board and provides valuable information.|
 |@kevinGodell|Has single-handedly provided important features and techniques for Shinobi. Such as MJPEG and HLS... and much more.|
-|@techrockedge|Provided valuable information and code. Has diagnosed bugs and |
+|@techrockedge|Provided valuable information and code. Has diagnosed bugs and brought new techniques to Shinobi with IR-based motion detection.|
 |@mrproper|Provided valuable information and code.|
 |@kzap|Added Mac OS install instructions|
 
