@@ -5,7 +5,7 @@ The people mentioned on this page, I have no clue whether or not they identify t
 Thank You from Moe Alam.
 
 |@knackrack615|Opened the first community chat board for Shinobi. Helps maintain current board and provides valuable information.|
-|@kevinGodell|Has single-handedly provided important features and techniques for Shinobi. Such as MJPEG and HLS as well as fixing Base64's half image issue.|
+|@kevinGodell|Has provided important features and techniques for Shinobi. Such as MJPEG and HLS as well as fixing Base64's half image issue.|
 |@techrockedge|Provided valuable information and code. Has diagnosed bugs and brought new techniques to Shinobi with IR-based motion detection.|
 |@mrproper|Provided valuable information and code.|
 |@turbomettwurst|Added Docker File|
