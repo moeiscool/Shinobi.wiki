@@ -25,51 +25,41 @@ Shinobi can be used as a Baby Monitor, Construction Site Montage viewer, Store C
 
 # Why make this? Other solutions already exist.
 
-I want to help people. If a community is born from it, I welcome it but it is not my goal to make friends. I believe becoming friends is part of the result. I want to make a platform where the regular person could get their security system setup with ease. Where protecting one's assets isn't costly or painful. In short : I want to make a great CCTV platform.
+I want to help people. I want to make a turnkey solution with advanced features. In short : I want to make a world class CCTV platform.
 
 I needed something to start with and my brother suggested ZoneMinder... so I took to the internet for more answers.
 
 ZoneMinder was the primary choice but it wasn't as expected. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
 
-Before getting onto the list i want to say Thank You ZoneMinder. With you I learned PHP and JavaScript. You were a major reason why I opened documentation on programming languages for many years. As much as there are critical statements about zoneminder, there is praise that can't be found in words. For without you there may be no Shinobi. Is it not often sensei are some day surpassed by their unruly pupil?
+Before getting onto the list i want to say Thank You ZoneMinder. With you I learned PHP and JavaScript. You were a major reason why I opened documentation on programming languages for many years. As much as there are critical statements about ZoneMinder, there is praise that can't be found in words. For without you there may be no Shinobi. Is it not often sensei are some day surpassed by their unruly pupil?
 
-- **MJPEG streams are beyond unusable in modern applications.**
-    - Essentially with MJPEG you are opening a new stream everytime you create an image with an MJPEG url. Even if you remove this element it will continue to eat resources from the server and client. Only way to deal with it currently is through an `iframe` or `popup`. Neither of which should be considered acceptable.
-    - Shinobi addresses this with `WebSocket` streams. As frames are captured by FFMPEG they are base64 encoded and sent to the client.
-    - As of January 2017 : Shinobi can output HLS (m3u8) and MJPEG also.
+- **MJPEG streams : no good**
+    - With MJPEG you are opening a new stream every time you create an image with an MJPEG url. Even if you remove this element it will continue to eat resources from the server and client. Only way to deal with it currently is through an `iframe`, `popup`, or `hard refresh`.
+    - Shinobi addresses this with `Websocket` streams. As frames are captured by FFMPEG they are base64 encoded and sent to the client.
+    - As of January 2017 : Shinobi can output HLS (m3u8) and MJPEG (in an iframe) also.
     
-- **JPEG Storage is just a terrible idea.**
-    - Saving each frame as a separate file in JPEG format can have a seriously detrmental effect on storage space and the hardware itself. Hardware is more likely to fail under the stress of continuously saving frames to storage.
+- **JPEG Storage : mildly acceptable**
+    - Saving each frame as a separate file in JPEG format can have a seriously detrimental effect on storage space and the hardware itself. Hardware is more likely to fail under the stress of continuously saving frames to storage.
     - Shinobi saves to WebM and MP4 files. While MP4 takes a fair amount of space.. its level of CPU usage during encoding for H.264 streams is just amazing.
 
-- **Using languages that are not needed.**
-    - You'll find that ZoneMinder uses multiple languages to achieve very small results. This probably just because of the time it was written in... but with that said all the devs currently working on it should have addressed these issues and removed unecessary steps, languages, and files. ZoneMinder uses Perl, PHP, JavaScript, C, HTML, CSS, MySQL, and probably more.
+- **Using languages too many languages**
+    - You'll find that ZoneMinder uses multiple languages to achieve very small results. This probably just because of the time it was written in. ZoneMinder uses Perl, PHP, JavaScript, C++, HTML, CSS, MySQL, and probably more.
     - Shinobi uses JavaScript, HTML, CSS, and MySQL. Simple right? It should be.
 
-- **Using outdated or troublesome libraries.**
- - Mootools, need I say more? and the API is done with an added library called CakePHP... just.. why? Both libraries should have been replaced already with faster and modern solutions.
-
 - **Outdated methods**
- - Continuously hammering the database is not a good idea. It should already have had websockets added and interval refreshes removed completely before 2014.
- - For every camera Zoneminder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers. If electricity has a cost then it literally costs less to use Shinobi**
+ - Continuously hammering the database is not a good idea. Websockets can be used to get real-time data about events. Shinobi uses `socket.io`.
+ - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers.**
 
 - **General Issues**
- - ZoneMinder tends to crash a lot.
- - The interface is horrible. More than 10 years already. The interface should look like a modern application. Changing the background to black isn't good enough.
- - No Audio Recording
- - No ability to restream
- - Cannot create videos from Websocket, mainly because it has no websocket feature added.
-   - Shinobi has this feature to use internet-enabled smartphones as dashcams.
+ - Interface requires ajax or Websocket.
+ - No Audio recording
+ - No ability to re-stream
 
-> *What builds the arrogance to say such things?*
+> As much as ZoneMinder is godly among CCTV applications. It only has this praise because no other solutions existed until Shinobi came along. If they did they were a mere sliver in ZoneMinder's shadow. At first I tried to fix the issues ZoneMinder was having by myself as I was using the `video` branch which was not updated with the rest of ZoneMinder. I needed MP4 recording.
 
-> Well, you can be sure that I didn't always think so poorly of zoneminder. Honestly it was thought of highly in my life. It had credibility in my mind before I even used it. ZoneMinder, the name alone had power. Such high praise from the internet and my own brother.
+> The more I worked on ZoneMinder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> As much as ZoneMinder was godly among CCTV applications. It only had this praise because no other solutions existed. If they did they were a mere sliver in zoneminder's shadow. At first I tried to fix the issues zoneminder was having by myself as I was using the `video` branch which was not updated with the rest of zoneminder. I needed mp4 recording and a part of me thought they would get that in within a reasonable amount of time, I was wrong.
-
-> The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
-
-Neither ZoneMinder devs or I are competing with each other. Frankly it's not a possibility, Our goals are much too different. They are looking to make a community, make friends. I am looking to make a great CCTV platform, I believe becoming friends is a part of that result. ZoneMinder in it for the short run and Shinobi in it for the long run. We would not find each other in the same race.
+Neither ZoneMinder devs or I are competing with each other. Frankly it's not a possibility, Our goals are different. They are looking to make an awesome open-source cctv community, make friends. My focus is on the platform, I am looking to make an amazing CCTV platform. I believe becoming friends is a part of that result.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
 
