@@ -69,8 +69,6 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 > The more I worked on zoneminder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
 
-> By them taking so long to do decent updates, address issues, and still taking donations it implies *"Don't like ZM? Let's see you do better"*. In my mind this is a level of arrogance that must be brought to it's knees.
-
 Neither ZoneMinder devs or I are competing with each other. Frankly it's not a possibility, Our goals are much too different. They are looking to make a community, make friends. I am looking to make a great CCTV platform, I believe becoming friends is a part of that result. ZoneMinder in it for the short run and Shinobi in it for the long run. We would not find each other in the same race.
 
 <a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
