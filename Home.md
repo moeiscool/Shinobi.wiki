@@ -29,9 +29,9 @@ I want to help people. If a community is born from it, I welcome it but it is no
 
 I needed something to start with and my brother suggested ZoneMinder... so I took to the internet for more answers.
 
-ZoneMinder was the primary choice but it proved unstable. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
+ZoneMinder was the primary choice but it wasn't as expected. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
 
-Before getting onto the list i want to say Thank You ZoneMinder. With you I learned PHP and JavaScript. You were a major reason why I opened documentation on programming languages for many years. As much as there are critical statements about zoneminder, there is praise that can't be found in words. For without you there may be no Shinobi.
+Before getting onto the list i want to say Thank You ZoneMinder. With you I learned PHP and JavaScript. You were a major reason why I opened documentation on programming languages for many years. As much as there are critical statements about zoneminder, there is praise that can't be found in words. For without you there may be no Shinobi. Is it not often sensei are some day surpassed by their unruly pupil?
 
 - **MJPEG streams are beyond unusable in modern applications.**
     - Essentially with MJPEG you are opening a new stream everytime you create an image with an MJPEG url. Even if you remove this element it will continue to eat resources from the server and client. Only way to deal with it currently is through an `iframe` or `popup`. Neither of which should be considered acceptable.
