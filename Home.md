@@ -35,7 +35,7 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
     - Saving each frame as a separate file in JPEG format can have a seriously detrimental effect on storage space and the hardware itself. Hardware is more likely to fail under the stress of continuously saving frames to storage.
     - Shinobi saves to WebM and MP4 files. While MP4 takes a fair amount of space.. its level of CPU usage during encoding for H.264 streams is just amazing.
 
-- **Using languages too many languages**
+- **Using too many languages**
     - You'll find that ZoneMinder uses multiple languages to achieve very small results. This probably just because of the time it was written in. ZoneMinder uses Perl, PHP, JavaScript, C++, HTML, CSS, MySQL, and probably more.
     - Shinobi uses JavaScript, HTML, CSS, and MySQL. Simple right? It should be.
 
