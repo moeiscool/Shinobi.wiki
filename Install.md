@@ -1,4 +1,4 @@
-# This page will not longer be updated.
+# This page will no longer be updated.
 # Please Refer to <a href="https://shinobi.video/docs/start">ShinobiDocs</a>
 #
 #
