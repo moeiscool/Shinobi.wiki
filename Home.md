@@ -54,9 +54,9 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 Neither ZoneMinder devs or I are competing with each other. Frankly it's not a possibility, Our goals are different. They are looking to make an awesome open-source cctv community, make friends. My focus is on the platform, I am looking to make an amazing CCTV platform. I believe becoming friends is a part of that result.
 
-<a href="https://github.com/moeiscool/Shinobi/wiki/Supported-Systems">Supported Systems</a>
+<a href="https://shinobi.video/docs/supported ">Supported Systems</a>
 
-<a href="https://github.com/moeiscool/Shinobi/wiki/Install">How to Install and Run</a>
+<a href="https://shinobi.video/docs/start">How to Install and Run</a>
 
 
 # Author
