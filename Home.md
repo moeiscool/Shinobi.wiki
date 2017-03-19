@@ -41,12 +41,12 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
 
 - **Outdated methods**
  - Continuously hammering the database is not a good idea. Websockets can be used to get real-time data about events. Shinobi uses `socket.io`.
- - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers.**
+  - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers.**
 
 - **General Issues**
- - Interface requires ajax or Websocket.
- - No Audio recording
- - No ability to re-stream
+  - Interface requires ajax or Websocket.
+  - No Audio recording
+  - No ability to re-stream
 
 > As much as ZoneMinder is godly among CCTV applications. It only has this praise because no other solutions existed until Shinobi came along. If they did they were a mere sliver in ZoneMinder's shadow. At first I tried to fix the issues ZoneMinder was having by myself as I was using the `video` branch which was not updated with the rest of ZoneMinder. I needed MP4 recording.
 
