@@ -9,12 +9,12 @@
 - Records IP Cameras and Local Cameras
 - Streams by WebSocket
 - Save to WebM and MP4
- - Other formats will be added after codec choices are less confusing.
+  - Other formats will be added after codec choices are less confusing.
 - API
- - Get videos
- - Get monitors
- - Change monitor modes : Disabled, Watch, Record
- - Embedding streams
+  - Get videos
+  - Get monitors
+  - Change monitor modes : Disabled, Watch, Record
+  - Embedding streams
 
 # Why make this? Other solutions already exist.
 
