@@ -3,7 +3,7 @@
 
 **A Quick Look at Shinobi <a href="https://www.youtube.com/watch?v=Z2hr5E8w8Q8">YouTube</a>**
 
-<img src="https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo.gif">
+<img src="https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo5.jpg">
 
 **Noted Aspects**
 - Records IP Cameras and Local Cameras
