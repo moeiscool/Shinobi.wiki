@@ -4,7 +4,7 @@ $5 from each person that visits the github page would be enough. Currently all h
 
 **Bitcoin Address :** 1HtjAgbN9iEBfR4xqzwtJZmDUGcTkqoAPF
 
-**Paid Support :** <a href="http://cloudchat.online/cart/shinobi/">http://cloudchat.online/cart/shinobi/</a>
+**Paid Support :** <a href="http://cloudchat.online/cart/shinobi/">from @moeiscool, The Lead Developer</a>
  
 # Can't Donate $? That's alright.
 All these are donations in a way :)
