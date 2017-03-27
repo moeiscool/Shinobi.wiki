@@ -1,12 +1,10 @@
 $5 from each person that visits the github page would be enough. Currently all hours spent on Shinobi are entirely voluntary. There is no income from sharing this program with you, so all support means a great deal.
 
-### Just a side note: Patreonis the best way to donate : <a href="https://www.patreon.com/moeiscool">https://www.patreon.com/moeiscool</a> :)
+**PaypalAddress :** paypal@m03.ca
 
 **Bitcoin Address :** 1HtjAgbN9iEBfR4xqzwtJZmDUGcTkqoAPF
 
-<a href="https://www.patreon.com/moeiscool" title="Monthly Donation Subscriptions"><img src="https://www.patreon.com/images/patreon_navigation_logo_mini_orange.png"></a>
-<a href="https://www.youcaring.com/moealamthecreatorofshinobi-759887"><img width=60 src="https://static.youcaring.com/img/paypal-icon.svg"></a> 
-
+**Paid Support :** <a href="http://cloudchat.online/cart/shinobi/">http://cloudchat.online/cart/shinobi/</a>
  
 # Can't Donate $? That's alright.
 All these are donations in a way :)
