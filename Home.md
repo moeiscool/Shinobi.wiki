@@ -44,7 +44,6 @@ Before getting onto the list i want to say Thank You ZoneMinder. With you I lear
    - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers.**
 
 - **General Issues**
-  - Interface requires ajax or Websocket.
   - No Audio recording
   - No ability to re-stream
 
