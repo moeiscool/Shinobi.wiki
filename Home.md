@@ -68,7 +68,7 @@ Find me on <a href="https://shinobicctv.herokuapp.com/">Slack</a>! :)
 
 # Help make Shinobi the best Open Source CCTV platform.
 
-If you like Shinobi please check out some *<a href="https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi">ways you can help support Shinobi</a>*.
+If you like Shinobi please check out some *<a href="https://github.com/moeiscool/Shinobi/wiki/Support-Shinobi">ways you can help support Shinobi</a>*. Development with a man of 1 is a tough gig with bills to pay. Please consider Donating.
 
 # Credits
 
