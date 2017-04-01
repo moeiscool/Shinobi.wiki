@@ -40,7 +40,7 @@ ZoneMinder was the primary choice but it wasn't as expected. A few reasons are m
 
 - **Outdated methods**
    - Continuously hammering the database is not a good idea. Websockets can be used to get real-time data about events. Shinobi uses `socket.io`.
-   - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process for all viewers.**
+   - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process per camera for all viewers.**
 
 - **General Issues**
   - No Audio recording
