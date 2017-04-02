@@ -5,7 +5,7 @@
 
 <img src="https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo5.jpg">
 
-**Noted Aspects**
+# Key Aspects
 - Records IP Cameras and Local Cameras
 - Streams by WebSocket, HLS (includes audio), and MJPEG
 - Save to WebM and MP4
@@ -24,7 +24,7 @@
 - Stream Analyzer built-in (FFprobe GUI)
 - Monitor Groups
 - Can snapshot images from stream directly
-- Lower Bandiwth Mode (JPEG Mode)
+- Lower Bandwidth Mode (JPEG Mode)
   - Snapshot (cgi-bin) must be enabled in Monitor Settings
 - Control Cameras from Interface
 - API
