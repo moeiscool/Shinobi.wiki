@@ -34,41 +34,31 @@
   - Embedding streams
 - Dashboard Framework made with Google Material Design Lite, jQuery, and Bootstrap
 
-# Why make this? Other solutions already exist.
+## By coupling Shinobi with ZoneMinder you gain these advantages :
 
-I want to help people. I want to make a turnkey solution with advanced features. In short : I want to make a world class CCTV platform.
+- Gain multiple streaming types like HLS (.m3u8) and Base64 (frames over Websocket)
+- 1 Process opened by ZoneMinder for streaming
+  - Normally zoneminder will open a new process for each viewer but if viewed through shinobi it will only have 1 zoneminder process being watched by 1 shinobi process per camera for all viewers.
+- Better Interface for viewing streams
+- Another method to backup streams
+  - You can use Shinobi to upload directly to Owncloud (WebDAV)
+- Interface works in Mobile browsers (no need to install an app on every mobile device for viewing)
+  - For the best performance on iOS you can save Shinobi's shortcut and have it appear as an app with Safari
+- Re streaming capabilities - stream directly to another server like ffserver or gstreamer
 
-I needed something to start with and my brother suggested ZoneMinder... so I took to the internet for more answers.
+## How can one supercharge ZoneMinder?
+Just set Shinobi to consume your ZoneMinder streams just like a regular IP camera.
 
-ZoneMinder was the primary choice but it wasn't as expected. A few reasons are mentioned below. Solutions such as ispyconnect are not relevant as they have a cost for using their platform.
+## Wait a second what is Shinobi? And Why?
+Shinobi is a new CCTV/NVR platform. Made because ZoneMinder is a dying platform. Shinobi is evidence that ZoneMinder should have been much more than what it is now.
+
+Learn more about why I made Shinobi on the official website : https://shinobi.video/why
 
 
-- **MJPEG streams : no good**
-    - With MJPEG you are opening a new stream every time you create an image with an MJPEG url. Even if you remove this element it will continue to eat resources from the server and client. Only way to deal with it currently is through an `iframe`, `popup`, or `hard refresh`.
-    - Shinobi addresses this with `Websocket` streams. As frames are captured by FFMPEG they are base64 encoded and sent to the client.
-    - As of January 2017 : Shinobi can output HLS (m3u8) and MJPEG (in an iframe) also.
-    
-- **JPEG Storage : mildly acceptable**
-    - Saving each frame as a separate file in JPEG format can have a seriously detrimental effect on storage space and the hardware itself. Hardware is more likely to fail under the stress of continuously saving frames to storage.
-    - Shinobi saves to WebM and MP4 files. While MP4 takes a fair amount of space.. its level of CPU usage during encoding for H.264 streams is just amazing.
+### if you feel this way about zm, why "supercharge" it?
+Right now Shinobi can't do everything ZoneMinder does, just many of the important things like zone detection and filters. This means many people will still use ZoneMinder. 
 
-- **Using too many languages**
-    - You'll find that ZoneMinder uses multiple languages to achieve very small results. This probably just because of the time it was written in. ZoneMinder uses Perl, PHP, JavaScript, C++, HTML, CSS, MySQL, and probably more.
-    - Shinobi uses JavaScript, HTML, CSS, and MySQL. Simple right? It should be.
-
-- **Outdated methods**
-   - Continuously hammering the database is not a good idea. Websockets can be used to get real-time data about events. Shinobi uses `socket.io`.
-   - For every camera ZoneMinder creates a new process every time a viewer opens a stream. 1 Stream = 1 Process. **Shinobi uses 1 process per camera for all viewers.**
-
-- **General Issues**
-  - No Audio recording
-  - No ability to re-stream
-
-> As much as ZoneMinder is godly among CCTV applications. It only has this praise because no other solutions existed until Shinobi came along. If they did they were a mere sliver in ZoneMinder's shadow. At first I tried to fix the issues ZoneMinder was having by myself as I was using the `video` branch which was not updated with the rest of ZoneMinder. I needed MP4 recording.
-
-> The more I worked on ZoneMinder, the more bitter I became. Issues getting ignored for more than 1 year should have been the hint when I first started.
-
-Neither ZoneMinder devs or I are competing with each other. Frankly it's not a possibility, Our goals are different. They are looking to make an awesome open-source cctv community, make friends. My focus is on the platform, I am looking to make an amazing CCTV platform. I believe becoming friends is a part of that result.
+They can still use ZM, they can also get an upgrade.
 
 <a href="https://shinobi.video/docs/supported">Supported Systems</a>
 
