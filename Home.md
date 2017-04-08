@@ -34,7 +34,8 @@
   - Embedding streams
 - Dashboard Framework made with Google Material Design Lite, jQuery, and Bootstrap
 
-## By coupling Shinobi with ZoneMinder you gain these advantages :
+
+# Supercharge ZoneMinder with Shinobi
 
 - Gain multiple streaming types like HLS (.m3u8) and Base64 (frames over Websocket)
 - 1 Process opened by ZoneMinder for streaming
