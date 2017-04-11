@@ -59,7 +59,7 @@ Learn more about why I made Shinobi on the official website : https://shinobi.vi
 ### if you feel this way about zm, why "supercharge" it?
 Right now Shinobi can't do everything ZoneMinder does, just many of the important things like zone detection and filters. This means many people will still use ZoneMinder. 
 
-They can still use ZM, they can also get an upgrade.
+They can still use ZM, they can also get modern features.
 
 <a href="https://shinobi.video/docs/supported">Supported Systems</a>
 
