@@ -80,7 +80,12 @@ If you like Shinobi please check out some *<a href="https://github.com/moeiscool
 
 # Credits
 
-If you wish to use this software for commercial purposes please consider donating :) If not.. including my name would be nice.
+Paid license required only if you choose to bill your users for the use of Shinobi.
+Personal and Educational purposes do not require a license.
+Educational Institutions, such as high schools and universities, do not require the purchase of a license.
+
+<a href="http://cloudchat.online/cart/licenses/">http://cloudchat.online/cart/licenses/</a>
+
 ```
     Shinobi
     Copyright (C) 2016-2025 Moe Alam, moeiscool
