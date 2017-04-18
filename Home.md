@@ -6,6 +6,8 @@
 <img src="https://github.com/moeiscool/Shinobi/raw/master/web/libs/img/demo5.jpg">
 
 # Key Aspects
+- Defeats stream limit imposed by browsers
+  - With Base64 (Stream Type) and JPEG Mode (Option)
 - Records IP Cameras and Local Cameras
 - Streams by WebSocket, HLS (includes audio), and MJPEG
 - Save to WebM and MP4
