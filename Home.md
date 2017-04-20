@@ -87,38 +87,3 @@ Personal and Educational purposes do not require a license.
 Educational Institutions, such as high schools and universities, do not require the purchase of a license.
 
 <a href="http://cloudchat.online/cart/licenses/">http://cloudchat.online/cart/licenses/</a>
-
-```
-    Shinobi
-    Copyright (C) 2016-2025 Moe Alam, moeiscool
-
-    This program is free software; you can redistribute it and/or
-    modify it under the terms of the GNU General Public License
-    as published by the Free Software Foundation; either version 2
-    of the License, or (at your option) any later version.
-
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
-    
-    # Libraries Used
-    
-    vbox.css (the framework that does the vertical panel layout) - I honestly don't know who made this, i found it in a zip.
-    jQuery - http://jquery.com/
-    Socket.io - http://socket.io/
-    Bootstrap - http://getbootstrap.com/
-    Moment.js - http://momentjs.com/
-    Livestamp.js - https://mattbradley.github.io/livestampjs/
-    Font Awesome - http://fontawesome.io/
-    Node.js - https://nodejs.org
-    MySQL - https://www.mysql.com/
-    NPM: mysql - https://www.npmjs.com/package/mysql
-    NPM: crypto - https://www.npmjs.com/package/crypto
-    NPM: express - http://expressjs.com/
-    NPM: request - https://www.npmjs.com/package/request
-    NPM: connection-tester - https://www.npmjs.com/package/connection-tester
-    image : shinobi.jpg - the background image on the front page is not mine, there were no credits where i found it. it just looks cool :D
-    
-    and maybe a few others.
-```
