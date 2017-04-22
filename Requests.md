@@ -1,1 +1,1 @@
-If you would like to make a request or suggestion for a feature or plugin please head on over to <a href="https://shinobicctv.herokuapp.com/">Slack</a> and find moeiscool.
+If you would like to make a request or suggestion for a feature or plugin please head on over to <a href="https://cdn-images-1.medium.com/max/115/1*OoXboCzk0gYvTNwNnV4S9A@2x.png">Discord</a> and find moeiscool.
