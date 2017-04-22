@@ -6,7 +6,7 @@ Sure. Head on over to the [[https://github.com/moeiscool/Shinobi/wiki/API-Access
 
 ** Where can I make feature requests?
 
-In the #suggestions channel on [[https://shinobicctv.herokuapp.com/][Slack]]
+In the #suggestions channel on [[https://discordapp.com/invite/mdhmvuH][Discord]]
 
 ** How do I update?
 
