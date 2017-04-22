@@ -74,7 +74,7 @@ Moe Alam
 
 Follow me on <a href="https://twitter.com/moe_alam">Twitter</a>
 
-Find me on <a href="https://shinobicctv.herokuapp.com/">Slack</a>! :) 
+Find me on <a href="https://discordapp.com/invite/mdhmvuH">Discord</a>! :) 
 
 # Help make Shinobi the best Open Source CCTV platform.
 
