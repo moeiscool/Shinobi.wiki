@@ -1,4 +1,4 @@
-If you would like to make a request or suggestion for a feature or plugin please consider donating or ordering a support package.
+If you would like to make a request or suggestion for a feature please consider donating or ordering a support package.
 
 Once you have done so you may open a Ticket on the order site or find @moeiscool on Discord.
 
