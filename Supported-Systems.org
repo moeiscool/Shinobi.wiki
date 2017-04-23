@@ -1,1 +1,1 @@
-* [[http://shinobi.video/support][Moved to Shinobi Website]]
+* [[http://shinobi.video/docs/supported][Moved to Shinobi Website]]
