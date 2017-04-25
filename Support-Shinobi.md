@@ -2,7 +2,7 @@ $5 from each person that visits the github page would be enough. Currently all h
 
 **Paypal Address :** paypal@m03.ca
 
-**Bitcoin Address :** 1HtjAgbN9iEBfR4xqzwtJZmDUGcTkqoAPF
+**Bitcoin Address :** 1FvC7M8P9wVT1hXwHj8ugxpZj8JGfGyUDu
 
 **Paid Support :** <a href="http://cloudchat.online/cart/shinobi/">from @moeiscool, The Lead Developer</a>
  
